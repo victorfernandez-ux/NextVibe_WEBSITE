@@ -398,8 +398,8 @@
 <!-- Hero -->
 <section class="hero">
     <div class="container">
-        <h1><span class="h1-line">AI Automation Services for</span> <span class="h1-line focus-line"><span class="hero-focus cyan" data-typewriter="hero.focuses" data-typewriter-items='["UK Recruitment Firms", "Marketing Agencies", "Coaches &amp; Consultants", "E-Commerce Brands"]'>UK Recruitment Firms</span></span></h1>
-        <p>Fixed prices. One practitioner. I build the workflow, hand it over documented, and you own it.</p>
+        <h1 data-i18n="servicesPage.hero.headline">AI Automation Services for UK Recruitment Firms</h1>
+        <p data-i18n="servicesPage.hero.subtitle">Fixed prices. One practitioner. I build the workflow, hand it over documented, and you own it.</p>
     </div>
 </section>
 
@@ -429,7 +429,7 @@
                 </div>
             </div>
             <div class="section-link">
-                <a href="blog/ai-automation-marketing-agencies.html">See exactly what to automate first in a marketing agency &rarr;</a>
+                <a href="blog/ai-automation-marketing-agencies.html" data-i18n="servicesPage.leadGen.link">See exactly what to automate first in a marketing agency →</a>
             </div>
         </div>
     </div>
@@ -461,7 +461,7 @@
                 </div>
             </div>
             <div class="section-link">
-                <a href="blog/ai-automation-coaches.html">How coaches save 15+ hours a week with onboarding and PM automation &rarr;</a>
+                <a href="blog/ai-automation-coaches.html" data-i18n="servicesPage.pm.link">How coaches save 15+ hours a week with onboarding and PM automation →</a>
             </div>
         </div>
     </div>
@@ -555,7 +555,7 @@
             </div>
         </div>
         <div class="section-link reveal" style="margin-top: 56px;">
-            <a href="about.html">Meet the team behind these systems &rarr;</a>
+            <a href="about.html" data-i18n="servicesPage.personas.link">Meet the team behind these systems →</a>
         </div>
     </div>
 </section>
@@ -596,45 +596,63 @@
 <section class="section section-alt">
     <div class="container">
         <div class="section-header reveal">
-            <h2>What it costs</h2>
-            <p>Three fixed prices, nothing hidden. Start small with a £95 rescue fix, or go straight to a full build.</p>
+            <h2 data-i18n="servicesPage.pricing.title">What it costs</h2>
+            <p data-i18n="servicesPage.pricing.subtitle">Four fixed prices, nothing hidden. Start at £49 with an instant Stripe checkout fix, or go straight to a full build.</p>
+        </div>
+        <div class="rescue-entry-card reveal">
+            <div class="rescue-entry-info">
+                <div class="pricing-name" data-i18n="servicesPage.pricing.fixNow">Fix it now</div>
+                <div class="pricing-amount">£49</div>
+                <div class="pricing-period" data-i18n="servicesPage.pricing.instantCheckout">instant checkout · 24-hour fix</div>
+            </div>
+            <div class="rescue-entry-features">
+                <ul class="pricing-features">
+                    <li>One broken Zapier, Make, n8n, or Python automation diagnosed and fixed</li>
+                    <li>Fault found, fixed and tested on a live run — short screen recording of the fix included</li>
+                    <li>Full refund if not delivered inside 24 working hours, no questions asked</li>
+                </ul>
+            </div>
+            <div class="rescue-entry-cta">
+                <a href="https://buy.stripe.com/cNicN5eFy9AkbaD5ycbo400" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="servicesPage.pricing.payNow">Pay now via Stripe</a>
+                <p class="rescue-stripe-note" data-i18n="servicesPage.pricing.stripeNote">Stripe checkout. UK invoiced.<br>Refund the same day if I miss the deadline.</p>
+            </div>
         </div>
         <div class="pricing-grid reveal">
             <div class="pricing-card">
-                <div class="pricing-name">Start small</div>
+                <div class="pricing-name" data-i18n="servicesPage.pricing.startSmall">Start small</div>
                 <div class="pricing-amount">£95</div>
-                <div class="pricing-period">fixed</div>
+                <div class="pricing-period" data-i18n="servicesPage.pricing.fixed">fixed</div>
                 <div class="pricing-desc">One broken workflow diagnosed and fixed within 48 hours.</div>
                 <ul class="pricing-features">
                     <li>The fault found, fixed and tested on a live run</li>
                     <li>A plain-English note on what broke and how to stop it recurring</li>
                     <li>Paid once. No subscription, no obligation to buy anything else</li>
                 </ul>
-                <a href="mailto:victor.fernandez@nextvibeai.com?subject=Automation%20Rescue" class="btn btn-outline">Send me the broken workflow</a>
+                <a href="mailto:victor.fernandez@nextvibeai.com?subject=Automation%20Rescue" class="btn btn-outline" data-i18n="servicesPage.pricing.sendBroken">Send me the broken workflow</a>
             </div>
             <div class="pricing-card featured">
-                <div class="pricing-name">One full build</div>
+                <div class="pricing-name" data-i18n="servicesPage.pricing.oneFullBuild">One full build</div>
                 <div class="pricing-amount">£450</div>
-                <div class="pricing-period">fixed. £300 for the first three founding clients.</div>
+                <div class="pricing-period" data-i18n="servicesPage.pricing.fixedDiscount">fixed. £300 for the first three founding clients.</div>
                 <div class="pricing-desc">One automation scoped, built and handed over in five working days.</div>
                 <ul class="pricing-features">
                     <li>Scope agreed in writing before I start: one workflow, clear boundaries</li>
                     <li>Built and tested on your live data and your real tools</li>
                     <li>Documentation and handover so it runs without me</li>
                 </ul>
-                <a href="mailto:victor.fernandez@nextvibeai.com?subject=5-Day%20Workflow" class="btn btn-primary">Start a 5-day build</a>
+                <a href="mailto:victor.fernandez@nextvibeai.com?subject=5-Day%20Workflow" class="btn btn-primary" data-i18n="servicesPage.pricing.startBuild">Start a 5-day build</a>
             </div>
             <div class="pricing-card">
-                <div class="pricing-name">The core offer</div>
+                <div class="pricing-name" data-i18n="servicesPage.pricing.coreOffer">The core offer</div>
                 <div class="pricing-amount">£2,500</div>
-                <div class="pricing-period">fixed. 50% on signature, 50% on handover. UK-invoiced via Stripe.</div>
+                <div class="pricing-period" data-i18n="servicesPage.pricing.fixedPayment">fixed. 50% on signature, 50% on handover. UK-invoiced via Stripe.</div>
                 <div class="pricing-desc">Two weeks: a full audit of your workflows, the first automation built, and a roadmap for the rest.</div>
                 <ul class="pricing-features">
                     <li>An audit that maps the processes worth automating and the hours each one eats</li>
                     <li>The highest-value automation built, tested and handed over inside the two weeks</li>
                     <li>A prioritised roadmap for everything else the audit found</li>
                 </ul>
-                <a href="https://calendly.com/victor-fernandez-nextvibeai" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Book the audit</a>
+                <a href="https://calendly.com/victor-fernandez-nextvibeai" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="servicesPage.pricing.bookAudit">Book the audit</a>
             </div>
         </div>
     </div>
@@ -644,27 +662,27 @@
 <section class="related-reading">
     <div class="container">
         <div class="section-header reveal" style="margin-bottom: 40px;">
-            <h2 style="font-size: clamp(1.4rem, 2.4vw, 1.9rem);">Read Before You Build</h2>
-            <p>Frameworks and guides that help you decide what to automate first.</p>
+            <h2 style="font-size: clamp(1.4rem, 2.4vw, 1.9rem);" data-i18n="servicesPage.relatedReading.title">Read Before You Build</h2>
+            <p data-i18n="servicesPage.relatedReading.subtitle">Frameworks and guides that help you decide what to automate first.</p>
         </div>
         <div class="related-grid reveal">
             <a href="blog/ai-leverage-stack-framework.html" class="related-card">
-                <span class="related-tag">Framework</span>
-                <h4>The AI Leverage Stack</h4>
-                <p>The 3 layers every business needs to automate effectively — and why most companies build them in the wrong order.</p>
-                <span class="read-more">Read the framework &rarr;</span>
+                <span class="related-tag" data-i18n="servicesPage.relatedReading.card1Tag">Framework</span>
+                <h4 data-i18n="servicesPage.relatedReading.card1Title">The AI Leverage Stack</h4>
+                <p data-i18n="servicesPage.relatedReading.card1Desc">The 3 layers every business needs to automate effectively — and why most companies build them in the wrong order.</p>
+                <span class="read-more" data-i18n="servicesPage.relatedReading.card1Link">Read the framework →</span>
             </a>
             <a href="blog/ai-strategy-vs-chatgpt-subscriptions.html" class="related-card">
-                <span class="related-tag">Strategy</span>
-                <h4>AI Strategy vs. ChatGPT Subscriptions</h4>
-                <p>The difference between buying AI tools and building automated systems that actually run your business.</p>
-                <span class="read-more">Read the article &rarr;</span>
+                <span class="related-tag" data-i18n="servicesPage.relatedReading.card2Tag">Strategy</span>
+                <h4 data-i18n="servicesPage.relatedReading.card2Title">AI Strategy vs. ChatGPT Subscriptions</h4>
+                <p data-i18n="servicesPage.relatedReading.card2Desc">The difference between buying AI tools and building automated systems that actually run your business.</p>
+                <span class="read-more" data-i18n="servicesPage.relatedReading.card2Link">Read the article →</span>
             </a>
             <a href="blog/chatgpt-prompts-arent-ai-strategy.html" class="related-card">
-                <span class="related-tag">Strategy</span>
-                <h4>ChatGPT Prompts Aren't AI Strategy</h4>
-                <p>Why "better prompts" is a dead end — and how to build systems that work without you watching.</p>
-                <span class="read-more">Read the article &rarr;</span>
+                <span class="related-tag" data-i18n="servicesPage.relatedReading.card3Tag">Strategy</span>
+                <h4 data-i18n="servicesPage.relatedReading.card3Title">ChatGPT Prompts Aren't AI Strategy</h4>
+                <p data-i18n="servicesPage.relatedReading.card3Desc">Why "better prompts" is a dead end — and how to build systems that work without you watching.</p>
+                <span class="read-more" data-i18n="servicesPage.relatedReading.card3Link">Read the article →</span>
             </a>
         </div>
     </div>
@@ -673,10 +691,10 @@
 <!-- CTA -->
 <section class="cta">
     <div class="container reveal">
-        <h2>Ready to automate your <span class="cyan">admin</span>?</h2>
-        <p>Start small with a £95 rescue fix, or book a call to talk through the bigger picture.</p>
+        <h2 data-i18n="servicesPage.cta.headline">Ready to automate your desk admin?</h2>
+        <p data-i18n="servicesPage.cta.subtitle">Start at £49 with an instant rescue fix, or book a call to talk through the bigger picture.</p>
         <div class="cta-actions">
-            <a href="mailto:victor.fernandez@nextvibeai.com?subject=Automation%20Rescue" class="btn btn-primary" style="padding: 14px 32px; font-size: 1rem;">Send me the broken workflow</a>
+            <a href="https://buy.stripe.com/cNicN5eFy9AkbaD5ycbo400" class="btn btn-primary" target="_blank" rel="noopener noreferrer" style="padding: 14px 32px; font-size: 1rem;" data-i18n="servicesPage.cta.payViaStripe">Pay £49 via Stripe</a>
             <a href="https://calendly.com/victor-fernandez-nextvibeai" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 14px 32px; font-size: 1rem;" data-i18n="nav.bookCall">Book a Call</a>
         </div>
     </div>
@@ -692,7 +710,8 @@
                 <a href="services.html" data-i18n="nav.services">Services</a>
                 <a href="about.html" data-i18n="nav.about">About</a>
                 <a href="contact.html" data-i18n="nav.contact">Contact</a>
-                <a href="blog/">Blog</a>
+                <a href="blog/" data-i18n="nav.blog">Blog</a>
+                <a href="https://buy.stripe.com/cNicN5eFy9AkbaD5ycbo400" target="_blank" rel="noopener noreferrer" data-i18n="footer.rescue">£49 Rescue</a>
             </div>
             <div class="footer-social">
                 <a href="https://linkedin.com/in/victorfernandez-ai" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
