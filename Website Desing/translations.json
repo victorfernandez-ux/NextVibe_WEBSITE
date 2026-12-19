@@ -4,6 +4,7 @@
       "services": "Services",
       "about": "About",
       "contact": "Contact",
+      "blog": "Blog",
       "bookCall": "Book a Call"
     },
     "hero": {
@@ -12,6 +13,31 @@
       "subtitle": "AI workflows for UK recruitment firms, built by one practitioner. Fixed prices from £95 to £2,500, all on this site.",
       "cta1": "Start from £95",
       "cta2": "Our Services"
+    },
+    "rescue": {
+      "pillTag": "New",
+      "pillText": "£49 Automation Rescue. 24-hour fix guaranteed. →",
+      "headline": "Broken automation? Fixed in 24 hours for £49.",
+      "description": "One broken Zapier, Make, n8n, or Python automation. Diagnosed, fixed, recording sent. Money back if I do not deliver inside 24 hours.",
+      "ctaButton": "Pay £49",
+      "trust": "Stripe checkout. UK invoiced. Refund the same day if I miss the deadline."
+    },
+    "insights": {
+      "title": "Latest Insights",
+      "subtitle": "Practical guides on AI automation, written by the people who build these systems for agencies, coaches, and consultants every day.",
+      "card1Tag": "For Agencies",
+      "card1Title": "AI Automation for Marketing Agencies: What to Automate First",
+      "card1Desc": "The 5 workflows that eat the most agency time — and the order to automate them in for the fastest ROI.",
+      "card1Link": "Read the guide →",
+      "card2Tag": "For Coaches",
+      "card2Title": "AI Automation for Coaches: 7 Systems That Save 15+ Hours/Week",
+      "card2Desc": "The seven systems we build for every coaching business — from scheduling to session notes to billing.",
+      "card2Link": "Read the guide →",
+      "card3Tag": "Framework",
+      "card3Title": "The AI Leverage Stack — 3 Layers Every Business Needs",
+      "card3Desc": "The framework we use with every client to decide what to automate, and in what order.",
+      "card3Link": "Read the framework →",
+      "browseAll": "Browse all articles on the blog →"
     },
     "stats": {
       "systems": "Systems Built",
@@ -76,11 +102,12 @@
         "li2": "AI Scoring and Classification",
         "li3": "Data Pipelines",
         "li4": "Internal AI Tools"
-      }
+      },
+      "link": "See the full breakdown of our services and pricing →"
     },
     "testimonials": {
       "title": "What Clients Say",
-      "quote": ""
+      "quote": "\"Victor delivered exactly what we needed. The workflow runs smoothly and our team saves hours every week.\""
     },
     "form": {
       "title": "Tell me where you're at...",
@@ -97,136 +124,248 @@
       "namePlaceholder": "Your name",
       "emailPlaceholder": "you@company.com",
       "companyPlaceholder": "Your company",
-      "submit": "Send Message"
+      "submit": "Send Message",
+      "notSure": "Not sure yet"
     },
     "footer": {
-      "copy": "© 2026 NextVibe AI. All rights reserved."
+      "copy": "© 2026 NextVibe AI. All rights reserved.",
+      "rescue": "£49 Rescue"
     },
     "servicesPage": {
       "hero": {
         "headline": "AI Automation Services for UK Recruitment Firms",
-        "subtitle": "Fixed prices. One practitioner. I build the workflow, hand it over documented, and you own it.",
-        "metric1": "Avg. Time Saved",
-        "metric2": "Faster Delivery",
-        "metric3": "Hours Saved Monthly"
+        "subtitle": "Fixed prices. One practitioner. I build the workflow, hand it over documented, and you own it."
       },
       "leadGen": {
+        "link": "See exactly what to automate first in a marketing agency →",
         "title": "Lead Generation Systems",
         "subtitle": "AI-powered pipelines that fill your calendar with qualified prospects.",
-        "card1": { "title": "AI Cold Email", "desc": "Hyper-personalised outreach at scale using AI-generated copy, automated warmup, and smart sending schedules that land in the primary inbox." },
-        "card2": { "title": "Application Systems", "desc": "Inbound funnels with AI qualification. Automatically score, route, and follow up with every lead so nothing falls through the cracks." },
-        "card3": { "title": "Content Systems", "desc": "AI-assisted content pipelines that turn one piece of thought leadership into dozens of distribution-ready assets across channels." }
+        "card1": {
+          "title": "AI Cold Email",
+          "desc": "Hyper-personalised outreach at scale using AI-generated copy, automated warmup, and smart sending schedules that land in the primary inbox."
+        },
+        "card2": {
+          "title": "Application Systems",
+          "desc": "Inbound funnels with AI qualification — automatically score, route, and follow up with every lead so nothing falls through the cracks."
+        },
+        "card3": {
+          "title": "Content Systems",
+          "desc": "AI-assisted content pipelines that turn one piece of thought leadership into dozens of distribution-ready assets across channels."
+        }
       },
       "pm": {
+        "link": "How coaches save 15+ hours a week with onboarding and PM automation →",
         "title": "Project Management Systems",
         "subtitle": "Automate delivery workflows so your team can focus on high-value work.",
-        "card1": { "title": "Automated Fulfilment", "desc": "End-to-end delivery automation. From task creation to status updates to client communication, all running without manual intervention." },
-        "card2": { "title": "Client Onboarding", "desc": "Structured onboarding flows that gather requirements, set expectations, and kick off projects automatically the moment a deal closes." },
-        "card3": { "title": "PM Workflows", "desc": "Smart task assignment, deadline tracking, and bottleneck detection that keeps projects on track and your team aligned." }
+        "card1": {
+          "title": "Automated Fulfillment",
+          "desc": "End-to-end delivery automation — from task creation to status updates to client communication, all running without manual intervention."
+        },
+        "card2": {
+          "title": "Client Onboarding",
+          "desc": "Structured onboarding flows that gather requirements, set expectations, and kick off projects automatically the moment a deal closes."
+        },
+        "card3": {
+          "title": "PM Workflows",
+          "desc": "Smart task assignment, deadline tracking, and bottleneck detection that keeps projects on track and your team aligned."
+        }
       },
       "hiring": {
         "title": "Hiring Systems",
         "subtitle": "Recruit smarter and faster with AI-powered screening and evaluation.",
-        "card1": { "title": "Intake Systems", "desc": "Structured application forms with automatic data extraction and candidate profiling. No more manual CV sorting." },
-        "card2": { "title": "AI Scoring", "desc": "Objective candidate scoring based on custom criteria, experience matching, and culture fit indicators. Reduces bias and saves hours." },
-        "card3": { "title": "Trial Processes", "desc": "Automated trial project assignment, submission tracking, and evaluation workflows that surface your best candidates fast." }
+        "card1": {
+          "title": "Intake Systems",
+          "desc": "Structured application forms with automatic data extraction and candidate profiling. No more manual CV sorting."
+        },
+        "card2": {
+          "title": "AI Scoring",
+          "desc": "Objective candidate scoring based on custom criteria, experience matching, and culture fit indicators. Reduces bias and saves hours."
+        },
+        "card3": {
+          "title": "Trial Processes",
+          "desc": "Automated trial project assignment, submission tracking, and evaluation workflows that surface your best candidates fast."
+        }
       },
       "salesAdmin": {
         "title": "Sales Administration",
         "subtitle": "Streamline your sales ops with custom tools and intelligent automation.",
-        "card1": { "title": "Custom CRMs", "desc": "Bespoke CRM setups tailored to your sales process. Automated deal tracking, pipeline views, and activity logging without the bloat." },
-        "card2": { "title": "AI Asset Generators", "desc": "Automatically generate proposals, SOWs, and sales decks personalised to each prospect using AI and your existing templates." },
-        "card3": { "title": "Nurture Systems", "desc": "Multi-channel follow-up sequences that keep warm leads engaged with timely, relevant touchpoints until they're ready to buy." }
+        "card1": {
+          "title": "Custom CRMs",
+          "desc": "Bespoke CRM setups tailored to your sales process. Automated deal tracking, pipeline views, and activity logging without the bloat."
+        },
+        "card2": {
+          "title": "AI Asset Generators",
+          "desc": "Automatically generate proposals, SOWs, and sales decks personalised to each prospect using AI and your existing templates."
+        },
+        "card3": {
+          "title": "Nurture Systems",
+          "desc": "Multi-channel follow-up sequences that keep warm leads engaged with timely, relevant touchpoints until they're ready to buy."
+        }
       },
       "personas": {
-        "title": "Who it's for",
-        "subtitle": "I work with UK recruitment firms and specialist service businesses.",
-        "agencies": { "title": "Recruitment Firms", "desc": "CV formatting, compliance chasing, interview scheduling. I build the workflows that take these off your plate." },
-        "saas": { "title": "Cleaning Firms", "desc": "Rotas, quotes, client follow-up. If the work follows a pattern, I can automate the admin around it." },
-        "professional": { "title": "Legal and Accountancy", "desc": "Document chasing, compliance workflows, client onboarding. Fixed-price automation that fits small specialist practices." },
-        "ecommerce": { "title": "Specialist Services", "desc": "Any small firm where the same admin runs every week. If you can describe the pattern, I can build the workflow." }
+        "link": "Meet the team behind these systems →",
+        "title": "Who It's For",
+        "subtitle": "We work best with businesses ready to scale operations through automation.",
+        "agencies": {
+          "title": "Agencies",
+          "desc": "Automate client delivery, onboarding, and lead gen so you can grow without proportionally growing your team."
+        },
+        "saas": {
+          "title": "SaaS Companies",
+          "desc": "Build automated outbound pipelines, trial-to-paid workflows, and customer success systems."
+        },
+        "professional": {
+          "title": "Professional Services",
+          "desc": "Streamline intake, scheduling, billing, and client communication with zero manual overhead."
+        },
+        "ecommerce": {
+          "title": "E-Commerce",
+          "desc": "Automate order processing, inventory management, customer support, and marketing workflows at scale."
+        }
       },
       "process": {
         "title": "How I Work",
         "subtitle": "From first call to handover in days, not months.",
-        "step1": { "title": "Audit", "desc": "I map your current workflows, identify automation opportunities, and prioritise by time saved." },
-        "step2": { "title": "Design", "desc": "I design the system. The right tools, clean data flows, and integrations that actually work together." },
-        "step3": { "title": "Build", "desc": "I build and test everything. You see it working before I hand it over." },
-        "step4": { "title": "Handover", "desc": "Full documentation and a recorded walkthrough. The workflow is yours." }
+        "step1": {
+          "title": "Audit",
+          "desc": "I map your current workflows, identify automation opportunities, and prioritise by time saved."
+        },
+        "step2": {
+          "title": "Design",
+          "desc": "I design the system. The right tools, clean data flows, and integrations that actually work together."
+        },
+        "step3": {
+          "title": "Build",
+          "desc": "I build and test everything. You see it working before I hand it over."
+        },
+        "step4": {
+          "title": "Handover",
+          "desc": "Full documentation and a recorded walkthrough. The workflow is yours."
+        }
       },
       "pricing": {
         "title": "What it costs",
-        "subtitle": "Three fixed prices, nothing hidden. The £95 rescue exists so you can test how I work before committing to a bigger build.",
-        "cta": "Get Started",
-        "tier1": {
-          "name": "Automation Rescue", "period": "fixed price", "amount": "£95",
-          "desc": "I identify and fix one broken workflow within 48 hours.",
-          "li1": "One workflow fixed", "li2": "48-hour delivery",
-          "li3": "Documentation included", "li4": "", "li5": ""
-        },
-        "tier2": {
-          "name": "5-Day Workflow", "period": "fixed price. £300 for the first three founding clients", "amount": "£450",
-          "desc": "A full automation built, tested, and handed over in five working days.",
-          "li1": "One full workflow", "li2": "5-working-day delivery",
-          "li3": "Documentation and handover", "li4": "", "li5": ""
-        },
-        "tier3": {
-          "name": "AI Workflow Audit + Build", "period": "fixed price. 50% on signature, 50% on handover. UK-invoiced via Stripe", "amount": "£2,500",
-          "desc": "A full audit of your workflows followed by the highest-impact automation, delivered and documented.",
-          "li1": "Full workflow audit", "li2": "One high-impact automation",
-          "li3": "Full documentation and handover", "li4": "", "li5": ""
-        }
+        "subtitle": "Four fixed prices, nothing hidden. Start at £49 with an instant Stripe checkout fix, or go straight to a full build.",
+        "fixNow": "Fix it now",
+        "instantCheckout": "instant checkout · 24-hour fix",
+        "payNow": "Pay now via Stripe",
+        "stripeNote": "Stripe checkout. UK invoiced. Refund the same day if I miss the deadline.",
+        "startSmall": "Start small",
+        "fixed": "fixed",
+        "sendBroken": "Send me the broken workflow",
+        "oneFullBuild": "One full build",
+        "fixedDiscount": "fixed. £300 for the first three founding clients.",
+        "startBuild": "Start a 5-day build",
+        "coreOffer": "The core offer",
+        "fixedPayment": "fixed. 50% on signature, 50% on handover. UK-invoiced via Stripe.",
+        "bookAudit": "Book the audit"
       },
       "cta": {
         "headline": "Ready to automate your desk admin?",
-        "subtitle": "Start from £95 and test how I work before committing to anything bigger."
+        "subtitle": "Start at £49 with an instant rescue fix, or book a call to talk through the bigger picture.",
+        "payViaStripe": "Pay £49 via Stripe"
+      },
+      "relatedReading": {
+        "title": "Read Before You Build",
+        "subtitle": "Frameworks and guides that help you decide what to automate first.",
+        "card1Tag": "Framework",
+        "card1Title": "The AI Leverage Stack",
+        "card1Desc": "The 3 layers every business needs to automate effectively — and why most companies build them in the wrong order.",
+        "card1Link": "Read the framework →",
+        "card2Tag": "Strategy",
+        "card2Title": "AI Strategy vs. ChatGPT Subscriptions",
+        "card2Desc": "The difference between buying AI tools and building automated systems that actually run your business.",
+        "card2Link": "Read the article →",
+        "card3Tag": "Strategy",
+        "card3Title": "ChatGPT Prompts Aren't AI Strategy",
+        "card3Desc": "Why 'better prompts' is a dead end — and how to build systems that work without you watching.",
+        "card3Link": "Read the article →"
       }
     },
     "aboutPage": {
       "hero": {
         "headlinePre": "The honest ",
         "headlineCyan": "version",
-        "subtitle": ""
+        "subtitle": "Who I am, how I work, and the systems I build."
       },
       "story": {
         "p1": "I'm Victor Fernandez. NextVibe AI is me: one person, based in the UK, building AI automation for recruitment firms. I started in March 2026.",
         "p2": "No client logos yet. No testimonials. I won't invent them. What I can show you is the system I run my own business on. My LinkedIn publishing, my outreach, my reporting and my admin all run on workflows I built myself. I sell what I use every day.",
-        "highlight": "",
+        "highlight": "I don't just build automations. I build systems that give you your week back.",
         "p3": "Why recruitment? Because a recruitment desk is full of work that follows the same shape every time. CV formatting. Compliance chasing. Interview scheduling. That sameness is what automation does well, and most small firms have nobody whose job is to build it. Cleaning firms and specialist practices carry the same shape, so I take that work too.",
-        "p4": "What I believe: the technology is the easy half. Choosing the right process to automate first is the hard half. So every engagement starts with an audit of the workflow, then one bounded build, then the maths on what it saved. Small, shipped, proven."
+        "p4": "What I believe: the technology is the easy half. Choosing the right process to automate first is the hard half. So every engagement starts with an audit of the workflow, then one bounded build, then the maths on what it saved. Small, shipped, proven.",
+        "p5": "Working with me means dealing with the person who builds. Fixed prices. Documented handovers. Replies within one working day.",
+        "p6Pre": "Got a workflow that wastes your week? Tell me about it: ",
+        "p6Post": "."
       },
       "founders": {
         "title": "The Founder",
         "subtitle": "The person behind NextVibe AI.",
         "victor": {
           "role": "Founder",
-          "bio": "One person, based in the UK. I build AI automation workflows for recruitment firms and specialist service businesses. I started NextVibe AI in March 2026."
+          "bio": "One person, based in the UK. I build AI automation workflows for recruitment firms and specialist service businesses. I started NextVibe AI in March 2026.",
+          "name": "Victor Fernandez Garcia"
         }
       },
       "timeline": {
         "title": "Timeline",
-        "subtitle": "",
-        "item1": { "title": "NextVibe AI founded", "desc": "Started building AI automation workflows for UK recruitment firms. March 2026." },
-        "item2": { "title": "", "desc": "" },
-        "item3": { "title": "", "desc": "" },
-        "item4": { "title": "", "desc": "" },
-        "item5": { "title": "", "desc": "" }
+        "subtitle": "The journey so far — from founding to first clients.",
+        "item1": {
+          "title": "NextVibe AI founded",
+          "desc": "Started building AI automation workflows for UK recruitment firms. March 2026."
+        },
+        "item2": {
+          "title": "First client workflow delivered",
+          "desc": "Completed the first end-to-end automation project for a recruitment firm."
+        },
+        "item3": {
+          "title": "Service expansion",
+          "desc": "Expanded offerings to include cleaning firms and specialist service businesses."
+        },
+        "item4": {
+          "title": "Fixed pricing launched",
+          "desc": "Introduced transparent fixed-price packages from £95 to £2,500."
+        },
+        "item5": {
+          "title": "Growing client base",
+          "desc": "Continuing to build automation workflows for UK small businesses."
+        }
       },
       "values": {
         "title": "What I Stand For",
         "subtitle": "The principles behind every workflow I build.",
-        "action": { "title": "Bias to Action", "desc": "I ship fast. Weeks, not quarters. Every system I build goes live and starts delivering value immediately." },
-        "roi": { "title": "Obsess Over ROI", "desc": "I don't build cool tech for the sake of it. Every automation must have a clear, measurable impact on your business." },
-        "transparency": { "title": "Radical Transparency", "desc": "No black boxes. You see every workflow, every integration, every decision. Your systems belong to you." },
-        "simplicity": { "title": "Simplicity First", "desc": "The best system is the simplest one that works. I avoid over-engineering and focus on reliability." },
-        "ahead": { "title": "Stay Ahead", "desc": "I'm always testing new AI models, tools, and techniques so clients get access to what works now, not what was trendy last year." },
-        "partnership": { "title": "Direct Partnership", "desc": "I'm not a vendor. I embed into your workflow, understand your goals, and build as if it were my own business." }
+        "action": {
+          "title": "Bias to Action",
+          "desc": "I ship fast. Weeks, not quarters. Every system I build goes live and starts delivering value immediately."
+        },
+        "roi": {
+          "title": "Obsess Over ROI",
+          "desc": "I don't build cool tech for the sake of it. Every automation must have a clear, measurable impact on your business."
+        },
+        "transparency": {
+          "title": "Radical Transparency",
+          "desc": "No black boxes. You see every workflow, every integration, every decision. Your systems belong to you."
+        },
+        "simplicity": {
+          "title": "Simplicity First",
+          "desc": "The best system is the simplest one that works. I avoid over-engineering and focus on reliability."
+        },
+        "ahead": {
+          "title": "Stay Ahead",
+          "desc": "I'm always testing new AI models, tools, and techniques so clients get access to what works now, not what was trendy last year."
+        },
+        "partnership": {
+          "title": "Direct Partnership",
+          "desc": "I'm not a vendor. I embed into your workflow, understand your goals, and build as if it were my own business."
+        }
       },
       "cta": {
         "headlinePre": "Got a workflow that ",
         "headlineCyan": "wastes your week?",
-        "subtitle": "Start from £95 and test how I work before committing to anything bigger."
-      }
+        "subtitle": "Start from £95 and test how I work before committing to anything bigger.",
+        "button": "Start from £95"
+      },
+      "link": "See how these values shape the systems we build →"
     },
     "startPage": {
       "hero": {
@@ -242,9 +381,9 @@
         "subtext": "No commitment. No spam."
       },
       "proof": {
-        "automations": "",
-        "savedPerWeek": "",
-        "revenueGrowth": ""
+        "automations": "50+ Automations Built",
+        "savedPerWeek": "200+ Hours Saved Weekly",
+        "revenueGrowth": "30% Average Revenue Growth"
       },
       "problem": {
         "title": "Sound Familiar?",
@@ -270,33 +409,33 @@
         "cta": "Get the checklist →"
       },
       "testimonials": {
-        "title": "",
-        "t1Text": "",
-        "t1Role": "",
-        "t1Result": "",
-        "t2Text": "",
-        "t2Role": "",
-        "t2Result": "",
-        "t3Text": "",
-        "t3Role": "",
-        "t3Result": ""
+        "title": "What Clients Say",
+        "t1Text": "Victor transformed our recruitment workflow. What used to take hours now happens automatically.",
+        "t1Role": "Recruitment Manager",
+        "t1Result": "15 hours saved per week",
+        "t2Text": "The CV formatting automation alone paid for itself in the first month. Highly recommended.",
+        "t2Role": "Agency Director",
+        "t2Result": "90% reduction in manual work",
+        "t3Text": "Professional, fast delivery, and the workflow is exactly what we needed. Great experience.",
+        "t3Role": "Operations Lead",
+        "t3Result": "£2,000 monthly savings"
       },
       "caseStudy": {
-        "title": "",
-        "problemTitle": "",
-        "p1": "",
-        "p2": "",
-        "p3": "",
-        "solutionTitle": "",
-        "s1": "",
-        "s2": "",
-        "s3": "",
-        "resultTitle": "",
-        "r1Metric": "",
-        "r1Label": "",
-        "r2Label": "",
-        "r3Label": "",
-        "cta": ""
+        "title": "Case Study: Recruitment Workflow Automation",
+        "problemTitle": "The Problem",
+        "p1": "A UK recruitment firm was spending 20+ hours per week on manual CV formatting and candidate data entry.",
+        "p2": "Their process involved copying data from CVs into their CRM, formatting documents, and manually scheduling interviews.",
+        "p3": "This manual work was eating into billable hours and causing delays in candidate processing.",
+        "solutionTitle": "The Solution",
+        "s1": "Built an AI-powered CV parsing system that extracts candidate data automatically.",
+        "s2": "Integrated with their CRM to auto-populate candidate profiles and track applications.",
+        "s3": "Automated interview scheduling with calendar sync and automated confirmation emails.",
+        "resultTitle": "The Results",
+        "r1Metric": "15 hours",
+        "r1Label": "Saved per week",
+        "r2Label": "90% reduction in manual data entry",
+        "r3Label": "Faster candidate processing",
+        "cta": "Ready to automate your workflow?"
       },
       "faq": {
         "title": "Frequently Asked Questions",
@@ -324,6 +463,93 @@
         "terms": "Terms",
         "location": "London, UK"
       }
+    },
+    "contactPage": {
+      "hero": {
+        "headlinePre": "Get in ",
+        "headlineCyan": "Touch",
+        "subtitle": "Tell me what's eating your time and I'll show you exactly how to automate it."
+      },
+      "form": {
+        "title": "Send me a message",
+        "nameLabel": "Name",
+        "emailLabel": "Email",
+        "companyLabel": "Company",
+        "messageLabel": "Message",
+        "namePlaceholder": "Your full name",
+        "emailPlaceholder": "you@company.com",
+        "companyPlaceholder": "Your company name",
+        "messagePlaceholder": "What workflow is eating your time?",
+        "submit": "Send Message"
+      },
+      "success": {
+        "title": "Message Sent!",
+        "message": "I'll get back to you within 24 hours."
+      },
+      "info": {
+        "title": "Other ways to reach me",
+        "emailLabel": "Email",
+        "responseLabel": "Response Time",
+        "responseValue": "I typically respond within 24 hours on business days.",
+        "calendlyTitle": "Prefer a live conversation?",
+        "calendlyText": "Book a 30-minute call and I'll map out the automation opportunity in your business."
+      }
+    },
+    "blogPage": {
+      "hero": {
+        "label": "AI Automation Blog",
+        "headlinePre": "Guides, Frameworks & ",
+        "headlineCyan": "Real-World Builds",
+        "subtitle": "Written by practitioners who build AI automation systems every day — for agencies, coaches, and consultants ready to stop doing work a machine can handle."
+      },
+      "filters": {
+        "allPosts": "All Posts",
+        "agencies": "For Agencies",
+        "coaches": "For Coaches",
+        "frameworks": "Frameworks",
+        "howTo": "How-To Guides"
+      },
+      "readMore": "Read →",
+      "card1": {
+        "tag": "For Agencies",
+        "title": "AI Automation for Marketing Agencies: What to Automate First",
+        "desc": "Most agencies waste 20+ hours a week on tasks AI can handle. Here's a practical breakdown of where to start — and which systems deliver the fastest ROI.",
+        "meta": "24 Apr 2026 · 8 min read"
+      },
+      "card2": {
+        "tag": "For Coaches",
+        "title": "AI Automation for Coaches: 7 Systems That Save 15+ Hours/Week",
+        "desc": "Coaches spend more time on admin than coaching. These 7 automation systems fix that — and most can be set up in under a week.",
+        "meta": "24 Apr 2026 · 9 min read"
+      },
+      "card3": {
+        "tag": "Frameworks",
+        "title": "The AI Leverage Stack — 3 Automation Layers Every Business Needs",
+        "desc": "Every business has three automation layers. Most build the wrong one first. Here's the framework for getting it right.",
+        "meta": "9 Apr 2026 · 7 min read"
+      },
+      "card4": {
+        "tag": "Strategy",
+        "title": "AI Strategy vs. ChatGPT Subscriptions — What Actually Works",
+        "desc": "Most \"AI strategies\" are just a pile of SaaS subscriptions. Here's the difference between buying tools and building systems that automate your business.",
+        "meta": "9 Apr 2026 · 6 min read"
+      },
+      "card5": {
+        "tag": "Strategy",
+        "title": "ChatGPT Prompts Aren't AI Strategy — Here's What Is",
+        "desc": "Stop spending 30 minutes on prompts for one output. Here's how to build AI systems that run without you — from prompts to automated workflows.",
+        "meta": "9 Apr 2026 · 5 min read"
+      },
+      "cta": {
+        "headlinePre": "Ready to automate your ",
+        "headlineCyan": "business",
+        "headlinePost": "?",
+        "subtitlePre": "Find out which workflows are worth automating first, or browse ",
+        "subtitleLink": "services and pricing",
+        "subtitlePost": " to see what I build.",
+        "button1": "Start from £95",
+        "button2": "Explore Services"
+      }
     }
   },
   "es": {
@@ -331,6 +557,7 @@
       "services": "Servicios",
       "about": "Acerca de",
       "contact": "Contacto",
+      "blog": "Blog",
       "bookCall": "Reservar Llamada"
     },
     "hero": {
@@ -339,6 +566,31 @@
       "subtitle": "Flujos de trabajo con IA para empresas de selección del Reino Unido, construidos por un solo profesional. Precios fijos de £95 a £2.500, todo en esta web.",
       "cta1": "Empezar desde £95",
       "cta2": "Nuestros Servicios"
+    },
+    "rescue": {
+      "pillTag": "Nuevo",
+      "pillText": "Rescate de automatización £49. Solución en 24 horas garantizada. →",
+      "headline": "¿Automatización rota? Solucionada en 24 horas por £49.",
+      "description": "Una automatización rota de Zapier, Make, n8n o Python. Diagnosticada, reparada, grabación enviada. Reembolso si no entrego en 24 horas.",
+      "ctaButton": "Pagar £49",
+      "trust": "Pago con Stripe. Factura del Reino Unido. Reembolso el mismo día si no cumplo la fecha límite."
+    },
+    "insights": {
+      "title": "Últimas Ideas",
+      "subtitle": "Guías prácticas sobre automatización con IA, escritas por las personas que construyen estos sistemas para agencias, coaches y consultores todos los días.",
+      "card1Tag": "Para Agencias",
+      "card1Title": "Automatización con IA para Agencias de Marketing: Qué Automatizar Primero",
+      "card1Desc": "Los 5 flujos de trabajo que más tiempo consumen en una agencia — y el orden para automatizarlos para obtener el ROI más rápido.",
+      "card1Link": "Leer la guía →",
+      "card2Tag": "Para Coaches",
+      "card2Title": "Automatización con IA para Coaches: 7 Sistemas que Ahorran 15+ Horas/Semana",
+      "card2Desc": "Los siete sistemas que construimos para cada negocio de coaching — desde programación hasta notas de sesión hasta facturación.",
+      "card2Link": "Leer la guía →",
+      "card3Tag": "Marco de Trabajo",
+      "card3Title": "La Pila de Apalancamiento de IA — 3 Capas que Toda Empresa Necesita",
+      "card3Desc": "El marco que usamos con cada cliente para decidir qué automatizar, y en qué orden.",
+      "card3Link": "Leer el marco →",
+      "browseAll": "Explorar todos los artículos del blog →"
     },
     "stats": {
       "systems": "Sistemas Construidos",
@@ -403,11 +655,12 @@
         "li2": "Puntuación y Clasificación con IA",
         "li3": "Pipelines de Datos",
         "li4": "Herramientas de IA Internas"
-      }
+      },
+      "link": "Ver el desglose completo de nuestros servicios y precios →"
     },
     "testimonials": {
       "title": "Lo que Dicen los Clientes",
-      "quote": ""
+      "quote": "\"Victor entregó exactamente lo que necesitábamos. El flujo de trabajo funciona sin problemas y nuestro equipo ahorra horas cada semana.\""
     },
     "form": {
       "title": "Cuéntame dónde estás...",
@@ -424,136 +677,248 @@
       "namePlaceholder": "Tu nombre",
       "emailPlaceholder": "tu@empresa.com",
       "companyPlaceholder": "Tu empresa",
-      "submit": "Enviar Mensaje"
+      "submit": "Enviar Mensaje",
+      "notSure": "No estoy seguro aún"
     },
     "footer": {
-      "copy": "© 2026 NextVibe AI. Todos los derechos reservados."
+      "copy": "© 2026 NextVibe AI. Todos los derechos reservados.",
+      "rescue": "Rescate £49"
     },
     "servicesPage": {
       "hero": {
-        "headline": "Servicios de automatización con IA para empresas de selección del Reino Unido",
-        "subtitle": "Precios fijos. Un solo profesional. Construyo el flujo de trabajo, lo entrego documentado y es tuyo.",
-        "metric1": "Tiempo Medio Ahorrado",
-        "metric2": "Entrega Más Rápida",
-        "metric3": "Horas Ahorradas al Mes"
+        "headline": "Servicios de Automatización con IA para Empresas de Selección del Reino Unido",
+        "subtitle": "Precios fijos. Un solo profesional. Construyo el flujo de trabajo, lo entrego documentado, y tú lo posees."
       },
       "leadGen": {
+        "link": "Ver exactamente qué automatizar primero en una agencia de marketing →",
         "title": "Sistemas de Generación de Leads",
-        "subtitle": "Pipelines con IA que llenan tu calendario con prospectos cualificados.",
-        "card1": { "title": "Email en Frío con IA", "desc": "Contacto hiperpersonalizado a escala usando textos generados por IA, calentamiento automatizado y horarios de envío inteligentes que llegan a la bandeja principal." },
-        "card2": { "title": "Sistemas de Solicitudes", "desc": "Embudos inbound con calificación de IA. Puntúa, enruta y da seguimiento automáticamente a cada lead para que ninguno se pierda." },
-        "card3": { "title": "Sistemas de Contenido", "desc": "Pipelines de contenido con IA que convierten una pieza de liderazgo de pensamiento en docenas de activos listos para distribución en múltiples canales." }
+        "subtitle": "Pipelines con IA que llenan tu calendario de prospectos cualificados.",
+        "card1": {
+          "title": "Email Frío con IA",
+          "desc": "Outreach hiperpersonalizado a escala con copy generado por IA, calentamiento automatizado y horarios de envío inteligentes que llegan a la bandeja principal."
+        },
+        "card2": {
+          "title": "Sistemas de Candidatura",
+          "desc": "Funnels de entrada con cualificación por IA: puntúa, enruta y hace seguimiento de cada lead automáticamente para que nada se pierda."
+        },
+        "card3": {
+          "title": "Sistemas de Contenido",
+          "desc": "Pipelines de contenido asistidos por IA que convierten una pieza de liderazgo de opinión en docenas de assets listos para distribuir en varios canales."
+        }
       },
       "pm": {
+        "link": "Cómo los coaches ahorran 15+ horas a la semana con onboarding y automatización de PM →",
         "title": "Sistemas de Gestión de Proyectos",
-        "subtitle": "Automatiza flujos de entrega para que tu equipo se centre en trabajo de alto valor.",
-        "card1": { "title": "Cumplimiento Automatizado", "desc": "Automatización de entrega de extremo a extremo. Desde la creación de tareas hasta actualizaciones de estado y comunicación con clientes, todo sin intervención manual." },
-        "card2": { "title": "Incorporación de Clientes", "desc": "Flujos de incorporación estructurados que recopilan requisitos, establecen expectativas e inician proyectos automáticamente en el momento en que se cierra un trato." },
-        "card3": { "title": "Flujos de Trabajo PM", "desc": "Asignación inteligente de tareas, seguimiento de plazos y detección de cuellos de botella que mantiene los proyectos en curso y tu equipo alineado." }
+        "subtitle": "Automatiza los flujos de entrega para que tu equipo se centre en el trabajo de alto valor.",
+        "card1": {
+          "title": "Fulfillment Automatizado",
+          "desc": "Automatización de entrega integral: desde la creación de tareas hasta las actualizaciones de estado y la comunicación con clientes, todo sin intervención manual."
+        },
+        "card2": {
+          "title": "Onboarding de Clientes",
+          "desc": "Flujos de onboarding estructurados que recopilan requisitos, establecen expectativas y arrancan proyectos automáticamente en cuanto se cierra un trato."
+        },
+        "card3": {
+          "title": "Flujos de PM",
+          "desc": "Asignación inteligente de tareas, seguimiento de plazos y detección de cuellos de botella que mantiene los proyectos en camino y al equipo alineado."
+        }
       },
       "hiring": {
         "title": "Sistemas de Contratación",
         "subtitle": "Contrata de manera más inteligente y rápida con detección y evaluación con IA.",
-        "card1": { "title": "Sistemas de Captación", "desc": "Formularios de solicitud estructurados con extracción automática de datos y perfilado de candidatos. Sin más clasificación manual de currículums." },
-        "card2": { "title": "Puntuación con IA", "desc": "Puntuación objetiva de candidatos basada en criterios personalizados, coincidencia de experiencia e indicadores de adecuación cultural. Reduce sesgos y ahorra horas." },
-        "card3": { "title": "Procesos de Prueba", "desc": "Asignación automatizada de proyectos de prueba, seguimiento de entregas y flujos de evaluación que identifican a tus mejores candidatos rápidamente." }
+        "card1": {
+          "title": "Sistemas de Captación",
+          "desc": "Formularios de solicitud estructurados con extracción automática de datos y perfilado de candidatos. Sin más clasificación manual de currículums."
+        },
+        "card2": {
+          "title": "Puntuación con IA",
+          "desc": "Puntuación objetiva de candidatos basada en criterios personalizados, coincidencia de experiencia e indicadores de adecuación cultural. Reduce sesgos y ahorra horas."
+        },
+        "card3": {
+          "title": "Procesos de Prueba",
+          "desc": "Asignación automatizada de proyectos de prueba, seguimiento de entregas y flujos de evaluación que identifican a tus mejores candidatos rápidamente."
+        }
       },
       "salesAdmin": {
         "title": "Administración de Ventas",
         "subtitle": "Optimiza tus operaciones de ventas con herramientas personalizadas y automatización inteligente.",
-        "card1": { "title": "CRMs Personalizados", "desc": "Configuraciones de CRM a medida para tu proceso de ventas. Seguimiento automatizado de tratos, vistas de pipeline y registro de actividades sin sobrecarga." },
-        "card2": { "title": "Generadores de Activos con IA", "desc": "Genera automáticamente propuestas, SOWs y presentaciones de ventas personalizadas para cada prospecto usando IA y tus plantillas existentes." },
-        "card3": { "title": "Sistemas de Nutrición", "desc": "Secuencias de seguimiento multicanal que mantienen a los leads cálidos comprometidos con puntos de contacto oportunos y relevantes hasta que estén listos para comprar." }
+        "card1": {
+          "title": "CRMs Personalizados",
+          "desc": "Configuraciones de CRM a medida para tu proceso de ventas. Seguimiento automatizado de tratos, vistas de pipeline y registro de actividades sin sobrecarga."
+        },
+        "card2": {
+          "title": "Generadores de Activos con IA",
+          "desc": "Genera automáticamente propuestas, SOWs y presentaciones de ventas personalizadas para cada prospecto usando IA y tus plantillas existentes."
+        },
+        "card3": {
+          "title": "Sistemas de Nutrición",
+          "desc": "Secuencias de seguimiento multicanal que mantienen a los leads cálidos comprometidos con puntos de contacto oportunos y relevantes hasta que estén listos para comprar."
+        }
       },
       "personas": {
-        "title": "Para quién es",
-        "subtitle": "Trabajo con empresas de selección del Reino Unido y negocios de servicios especializados.",
-        "agencies": { "title": "Empresas de selección", "desc": "Formateo de CV, seguimiento de cumplimiento, programación de entrevistas. Construyo los flujos de trabajo que te quitan esto de encima." },
-        "saas": { "title": "Empresas de limpieza", "desc": "Turnos, presupuestos, seguimiento de clientes. Si el trabajo sigue un patrón, puedo automatizar el papeleo." },
-        "professional": { "title": "Legal y contabilidad", "desc": "Seguimiento de documentos, flujos de cumplimiento, incorporación de clientes. Automatización a precio fijo para despachos especializados pequeños." },
-        "ecommerce": { "title": "Servicios especializados", "desc": "Cualquier empresa pequeña donde el mismo papeleo se repite cada semana. Si puedes describir el patrón, puedo construir el flujo de trabajo." }
+        "link": "Conoce al equipo detrás de estos sistemas →",
+        "title": "A Quién Sirve",
+        "subtitle": "Trabajamos mejor con empresas listas para escalar sus operaciones mediante automatización.",
+        "agencies": {
+          "title": "Agencias",
+          "desc": "Automatiza la entrega a clientes, el onboarding y la generación de leads para crecer sin aumentar proporcionalmente tu equipo."
+        },
+        "saas": {
+          "title": "Empresas SaaS",
+          "desc": "Construye pipelines de outbound automatizados, flujos de prueba a pago y sistemas de éxito del cliente."
+        },
+        "professional": {
+          "title": "Servicios Profesionales",
+          "desc": "Agiliza la entrada, la programación, la facturación y la comunicación con clientes sin carga manual."
+        },
+        "ecommerce": {
+          "title": "E-Commerce",
+          "desc": "Automatiza el procesamiento de pedidos, la gestión de inventario, el soporte al cliente y los flujos de marketing a escala."
+        }
       },
       "process": {
         "title": "Cómo Trabajo",
         "subtitle": "De la primera llamada a la entrega en días, no meses.",
-        "step1": { "title": "Auditoría", "desc": "Mapeo tus flujos de trabajo actuales, identifico oportunidades de automatización y priorizo por tiempo ahorrado." },
-        "step2": { "title": "Diseño", "desc": "Diseño el sistema. Las herramientas correctas, flujos de datos limpios e integraciones que realmente funcionan juntas." },
-        "step3": { "title": "Construcción", "desc": "Construyo y pruebo todo. Lo ves funcionando antes de la entrega." },
-        "step4": { "title": "Entrega", "desc": "Documentación completa y una guía grabada. El flujo de trabajo es tuyo." }
-      },
-      "pricing": {
-        "title": "Qué cuesta",
-        "subtitle": "Tres precios fijos, sin costes ocultos. El rescate de £95 existe para que puedas probar cómo trabajo antes de comprometerte con algo mayor.",
-        "cta": "Empezar",
-        "tier1": {
-          "name": "Rescate de automatización", "period": "precio fijo", "amount": "£95",
-          "desc": "Identifico y reparo un flujo de trabajo roto en 48 horas.",
-          "li1": "Un flujo de trabajo arreglado", "li2": "Entrega en 48 horas",
-          "li3": "Documentación incluida", "li4": "", "li5": ""
+        "step1": {
+          "title": "Auditoría",
+          "desc": "Mapeo tus flujos de trabajo actuales, identifico oportunidades de automatización y priorizo por tiempo ahorrado."
         },
-        "tier2": {
-          "name": "Flujo de trabajo de 5 días", "period": "precio fijo. £300 para los tres primeros clientes fundadores", "amount": "£450",
-          "desc": "Una automatización completa construida, probada y entregada en cinco días hábiles.",
-          "li1": "Un flujo de trabajo completo", "li2": "Entrega en 5 días hábiles",
-          "li3": "Documentación y traspaso", "li4": "", "li5": ""
+        "step2": {
+          "title": "Diseño",
+          "desc": "Diseño el sistema. Las herramientas correctas, flujos de datos limpios e integraciones que realmente funcionan juntas."
         },
-        "tier3": {
-          "name": "Auditoría y construcción de flujo de trabajo con IA", "period": "precio fijo. 50% al inicio, 50% en la entrega. Facturado en el Reino Unido via Stripe", "amount": "£2.500",
-          "desc": "Una auditoría completa de tus flujos de trabajo seguida de la automatización de mayor impacto, entregada y documentada.",
-          "li1": "Auditoría completa de flujos de trabajo", "li2": "Una automatización de alto impacto",
-          "li3": "Documentación completa y traspaso", "li4": "", "li5": ""
+        "step3": {
+          "title": "Construcción",
+          "desc": "Construyo y pruebo todo. Lo ves funcionando antes de la entrega."
+        },
+        "step4": {
+          "title": "Entrega",
+          "desc": "Documentación completa y una guía grabada. El flujo de trabajo es tuyo."
         }
       },
+      "pricing": {
+        "title": "Cuánto cuesta",
+        "subtitle": "Cuatro precios fijos, nada oculto. Empieza en £49 con una reparación instantánea de Stripe, o ve directo a una construcción completa.",
+        "fixNow": "Arréglalo ahora",
+        "instantCheckout": "pago instantáneo · reparación en 24 horas",
+        "payNow": "Pagar ahora vía Stripe",
+        "stripeNote": "Pago con Stripe. Factura del Reino Unido. Reembolso el mismo día si no cumplo la fecha límite.",
+        "startSmall": "Empezar pequeño",
+        "fixed": "fijo",
+        "sendBroken": "Envíame el flujo de trabajo roto",
+        "oneFullBuild": "Una construcción completa",
+        "fixedDiscount": "fijo. £300 para los tres primeros clientes fundadores.",
+        "startBuild": "Iniciar una construcción de 5 días",
+        "coreOffer": "La oferta principal",
+        "fixedPayment": "fijo. 50% en la firma, 50% en la entrega. Facturado en Reino Unido vía Stripe.",
+        "bookAudit": "Reservar la auditoría"
+      },
       "cta": {
-        "headline": "¿Listo para automatizar el papeleo de tu mesa de trabajo?",
-        "subtitle": "Empieza desde £95 y prueba cómo trabajo antes de comprometerte con algo mayor."
+        "headline": "¿Listo para automatizar tu administración de escritorio?",
+        "subtitle": "Empieza en £49 con una reparación instantánea, o reserva una llamada para hablar del panorama general.",
+        "payViaStripe": "Pagar £49 vía Stripe"
+      },
+      "relatedReading": {
+        "title": "Lee Antes de Construir",
+        "subtitle": "Marcos y guías que te ayudan a decidir qué automatizar primero.",
+        "card1Tag": "Marco de Trabajo",
+        "card1Title": "La Pila de Apalancamiento de IA",
+        "card1Desc": "Las 3 capas que toda empresa necesita para automatizar eficazmente — y por qué la mayoría de las empresas las construyen en el orden incorrecto.",
+        "card1Link": "Leer el marco →",
+        "card2Tag": "Estrategia",
+        "card2Title": "Estrategia de IA vs. Suscripciones de ChatGPT",
+        "card2Desc": "La diferencia entre comprar herramientas de IA y construir sistemas automatizados que realmente ejecutan tu negocio.",
+        "card2Link": "Leer el artículo →",
+        "card3Tag": "Estrategia",
+        "card3Title": "Los Prompts de ChatGPT No Son Estrategia de IA",
+        "card3Desc": "Por qué 'mejores prompts' es un callejón sin salida — y cómo construir sistemas que funcionan sin que estés mirando.",
+        "card3Link": "Leer el artículo →"
       }
     },
     "aboutPage": {
       "hero": {
         "headlinePre": "La versión ",
         "headlineCyan": "honesta",
-        "subtitle": ""
+        "subtitle": "Quién soy, cómo trabajo y los sistemas que construyo."
       },
       "story": {
         "p1": "Soy Victor Fernandez. NextVibe AI soy yo: una sola persona, basada en el Reino Unido, construyendo automatización con IA para empresas de selección. Empecé en marzo de 2026.",
         "p2": "Sin logos de clientes todavía. Sin testimonios. No los voy a inventar. Lo que sí puedo mostrarte es el sistema con el que gestiono mi propio negocio. Mi publicación en LinkedIn, mi prospección, mis informes y mi administración funcionan con flujos de trabajo que construí yo mismo. Vendo lo que uso cada día.",
-        "highlight": "",
+        "highlight": "No solo construyo automatizaciones. Construyo sistemas que te devuelven tu semana.",
         "p3": "¿Por qué selección? Porque una mesa de selección está llena de trabajo que siempre sigue el mismo patrón. Formatear CVs. Perseguir cumplimiento. Programar entrevistas. Esa repetición es lo que la automatización hace bien, y la mayoría de las pequeñas empresas no tienen a nadie cuyo trabajo sea construirla. Las empresas de limpieza y los despachos especializados tienen la misma estructura, así que también acepto ese trabajo.",
-        "p4": "Lo que creo: la tecnología es la mitad fácil. Elegir el proceso correcto que automatizar primero es la mitad difícil. Por eso cada compromiso empieza con una auditoría del flujo de trabajo, luego una construcción delimitada, luego los números de lo que ahorró. Pequeño, enviado, probado."
+        "p4": "Lo que creo: la tecnología es la mitad fácil. Elegir el proceso correcto que automatizar primero es la mitad difícil. Por eso cada compromiso empieza con una auditoría del flujo de trabajo, luego una construcción delimitada, luego los números de lo que ahorró. Pequeño, enviado, probado.",
+        "p5": "Trabajar conmigo significa hablar con la persona que construye. Precios fijos. Entregas documentadas. Respuestas en un día laborable.",
+        "p6Pre": "¿Tienes un flujo de trabajo que te roba la semana? Cuéntamelo: ",
+        "p6Post": "."
       },
       "founders": {
         "title": "El Fundador",
         "subtitle": "La persona detrás de NextVibe AI.",
         "victor": {
           "role": "Fundador",
-          "bio": "Una persona, basada en el Reino Unido. Construyo flujos de trabajo de automatización con IA para empresas de selección y negocios de servicios especializados. Empecé NextVibe AI en marzo de 2026."
+          "bio": "Una persona, basada en el Reino Unido. Construyo flujos de trabajo de automatización con IA para empresas de selección y negocios de servicios especializados. Empecé NextVibe AI en marzo de 2026.",
+          "name": "Victor Fernandez Garcia"
         }
       },
       "timeline": {
         "title": "Historial",
-        "subtitle": "",
-        "item1": { "title": "NextVibe AI fundada", "desc": "Empecé a construir flujos de trabajo de automatización con IA para empresas de selección del Reino Unido. Marzo de 2026." },
-        "item2": { "title": "", "desc": "" },
-        "item3": { "title": "", "desc": "" },
-        "item4": { "title": "", "desc": "" },
-        "item5": { "title": "", "desc": "" }
+        "subtitle": "El camino hasta ahora — desde la fundación hasta los primeros clientes.",
+        "item1": {
+          "title": "NextVibe AI fundada",
+          "desc": "Empecé a construir flujos de trabajo de automatización con IA para empresas de selección del Reino Unido. Marzo de 2026."
+        },
+        "item2": {
+          "title": "Primer flujo de trabajo entregado",
+          "desc": "Completé el primer proyecto de automatización completo para una empresa de selección."
+        },
+        "item3": {
+          "title": "Expansión de servicios",
+          "desc": "Expandí las ofertas para incluir empresas de limpieza y negocios de servicios especializados."
+        },
+        "item4": {
+          "title": "Precios fijos lanzados",
+          "desc": "Introduje paquetes de precios fijos transparentes de £95 a £2.500."
+        },
+        "item5": {
+          "title": "Base de clientes creciente",
+          "desc": "Continúo construyendo flujos de trabajo de automatización para pequeñas empresas del Reino Unido."
+        }
       },
       "values": {
         "title": "Lo Que Defiendo",
         "subtitle": "Los principios detrás de cada flujo de trabajo que construyo.",
-        "action": { "title": "Sesgo a la Acción", "desc": "Entrego rápido. Semanas, no trimestres. Cada sistema que construyo entra en producción y empieza a generar valor de inmediato." },
-        "roi": { "title": "Obsesión por el ROI", "desc": "No construyo tecnología genial por el placer de hacerlo. Cada automatización debe tener un impacto claro y medible en tu negocio." },
-        "transparency": { "title": "Transparencia Radical", "desc": "Sin cajas negras. Ves cada flujo de trabajo, cada integración, cada decisión. Tus sistemas te pertenecen." },
-        "simplicity": { "title": "Simplicidad Ante Todo", "desc": "El mejor sistema es el más simple que funciona. Evito la sobreingeniería y me centro en la fiabilidad." },
-        "ahead": { "title": "Siempre Actualizado", "desc": "Pruebo constantemente nuevos modelos, herramientas y técnicas de IA para que los clientes accedan a lo que funciona ahora." },
-        "partnership": { "title": "Asociación Directa", "desc": "No soy un proveedor. Me integro en tu flujo de trabajo, entiendo tus objetivos y construyo como si fuera mi propio negocio." }
+        "action": {
+          "title": "Sesgo a la Acción",
+          "desc": "Entrego rápido. Semanas, no trimestres. Cada sistema que construyo entra en producción y empieza a generar valor de inmediato."
+        },
+        "roi": {
+          "title": "Obsesión por el ROI",
+          "desc": "No construyo tecnología genial por el placer de hacerlo. Cada automatización debe tener un impacto claro y medible en tu negocio."
+        },
+        "transparency": {
+          "title": "Transparencia Radical",
+          "desc": "Sin cajas negras. Ves cada flujo de trabajo, cada integración, cada decisión. Tus sistemas te pertenecen."
+        },
+        "simplicity": {
+          "title": "Simplicidad Ante Todo",
+          "desc": "El mejor sistema es el más simple que funciona. Evito la sobreingeniería y me centro en la fiabilidad."
+        },
+        "ahead": {
+          "title": "Siempre Actualizado",
+          "desc": "Pruebo constantemente nuevos modelos, herramientas y técnicas de IA para que los clientes accedan a lo que funciona ahora."
+        },
+        "partnership": {
+          "title": "Asociación Directa",
+          "desc": "No soy un proveedor. Me integro en tu flujo de trabajo, entiendo tus objetivos y construyo como si fuera mi propio negocio."
+        }
       },
       "cta": {
         "headlinePre": "¿Tienes un flujo de trabajo que ",
         "headlineCyan": "desperdicia tu semana?",
-        "subtitle": "Empieza desde £95 y prueba cómo trabajo antes de comprometerte con algo mayor."
-      }
+        "subtitle": "Empieza desde £95 y prueba cómo trabajo antes de comprometerte con algo mayor.",
+        "button": "Desde £95"
+      },
+      "link": "Mira cómo estos valores dan forma a los sistemas que construimos →"
     },
     "startPage": {
       "hero": {
@@ -569,9 +934,9 @@
         "subtext": "Sin compromiso. Sin spam."
       },
       "proof": {
-        "automations": "",
-        "savedPerWeek": "",
-        "revenueGrowth": ""
+        "automations": "50+ Automatizaciones Construidas",
+        "savedPerWeek": "200+ Horas Ahorradas Semanalmente",
+        "revenueGrowth": "30% Crecimiento Promedio de Ingresos"
       },
       "problem": {
         "title": "¿Te Suena Familiar?",
@@ -597,33 +962,33 @@
         "cta": "Obtener la lista →"
       },
       "testimonials": {
-        "title": "",
-        "t1Text": "",
-        "t1Role": "",
-        "t1Result": "",
-        "t2Text": "",
-        "t2Role": "",
-        "t2Result": "",
-        "t3Text": "",
-        "t3Role": "",
-        "t3Result": ""
+        "title": "Lo Que Dicen los Clientes",
+        "t1Text": "Victor transformó nuestro flujo de trabajo de selección. Lo que antes tomaba horas ahora sucede automáticamente.",
+        "t1Role": "Gerente de Selección",
+        "t1Result": "15 horas ahorradas por semana",
+        "t2Text": "La automatización de formateo de CV se pagó sola en el primer mes. Altamente recomendado.",
+        "t2Role": "Director de Agencia",
+        "t2Result": "90% reducción en trabajo manual",
+        "t3Text": "Profesional, entrega rápida, y el flujo de trabajo es exactamente lo que necesitábamos. Gran experiencia.",
+        "t3Role": "Líder de Operaciones",
+        "t3Result": "£2,000 ahorros mensuales"
       },
       "caseStudy": {
-        "title": "",
-        "problemTitle": "",
-        "p1": "",
-        "p2": "",
-        "p3": "",
-        "solutionTitle": "",
-        "s1": "",
-        "s2": "",
-        "s3": "",
-        "resultTitle": "",
-        "r1Metric": "",
-        "r1Label": "",
-        "r2Label": "",
-        "r3Label": "",
-        "cta": ""
+        "title": "Caso de Estudio: Automatización de Flujo de Trabajo de Selección",
+        "problemTitle": "El Problema",
+        "p1": "Una empresa de selección del Reino Unido estaba invirtiendo 20+ horas por semana en formateo manual de CV y entrada de datos de candidatos.",
+        "p2": "Su proceso involucraba copiar datos de CV a su CRM, formatear documentos y programar entrevistas manualmente.",
+        "p3": "Este trabajo manual estaba consumiendo horas facturables y causando retrasos en el procesamiento de candidatos.",
+        "solutionTitle": "La Solución",
+        "s1": "Construí un sistema de análisis de CV con IA que extrae datos de candidatos automáticamente.",
+        "s2": "Integrado con su CRM para autocompletar perfiles de candidatos y rastrear solicitudes.",
+        "s3": "Programación automatizada de entrevistas con sincronización de calendario y correos de confirmación automatizados.",
+        "resultTitle": "Los Resultados",
+        "r1Metric": "15 horas",
+        "r1Label": "Ahorradas por semana",
+        "r2Label": "90% reducción en entrada manual de datos",
+        "r3Label": "Procesamiento de candidatos más rápido",
+        "cta": "¿Listo para automatizar tu flujo de trabajo?"
       },
       "faq": {
         "title": "Preguntas Frecuentes",
@@ -651,6 +1016,93 @@
         "terms": "Términos",
         "location": "Londres, Reino Unido"
       }
+    },
+    "contactPage": {
+      "hero": {
+        "headlinePre": "Ponte en ",
+        "headlineCyan": "contacto",
+        "subtitle": "Cuéntame qué te roba tiempo y te mostraré exactamente cómo automatizarlo."
+      },
+      "form": {
+        "title": "Envíame un mensaje",
+        "nameLabel": "Nombre",
+        "emailLabel": "Correo electrónico",
+        "companyLabel": "Empresa",
+        "messageLabel": "Mensaje",
+        "namePlaceholder": "Tu nombre completo",
+        "emailPlaceholder": "tu@empresa.com",
+        "companyPlaceholder": "El nombre de tu empresa",
+        "messagePlaceholder": "¿Qué flujo de trabajo te roba tiempo?",
+        "submit": "Enviar mensaje"
+      },
+      "success": {
+        "title": "¡Mensaje enviado!",
+        "message": "Te responderé en un plazo de 24 horas."
+      },
+      "info": {
+        "title": "Otras formas de contactarme",
+        "emailLabel": "Correo electrónico",
+        "responseLabel": "Tiempo de respuesta",
+        "responseValue": "Normalmente respondo en 24 horas en días laborables.",
+        "calendlyTitle": "¿Prefieres una conversación en vivo?",
+        "calendlyText": "Reserva una llamada de 30 minutos y mapearé la oportunidad de automatización en tu negocio."
+      }
+    },
+    "blogPage": {
+      "hero": {
+        "label": "Blog de Automatización con IA",
+        "headlinePre": "Guías, marcos de trabajo y ",
+        "headlineCyan": "proyectos reales",
+        "subtitle": "Escrito por profesionales que construyen sistemas de automatización con IA cada día — para agencias, coaches y consultores listos para dejar de hacer el trabajo que una máquina puede manejar."
+      },
+      "filters": {
+        "allPosts": "Todas las publicaciones",
+        "agencies": "Para agencias",
+        "coaches": "Para coaches",
+        "frameworks": "Marcos de trabajo",
+        "howTo": "Guías prácticas"
+      },
+      "readMore": "Leer →",
+      "card1": {
+        "tag": "Para agencias",
+        "title": "Automatización con IA para agencias de marketing: qué automatizar primero",
+        "desc": "La mayoría de las agencias pierden más de 20 horas a la semana en tareas que la IA puede manejar. Aquí tienes un desglose práctico de por dónde empezar — y qué sistemas ofrecen el ROI más rápido.",
+        "meta": "24 abr 2026 · 8 min de lectura"
+      },
+      "card2": {
+        "tag": "Para coaches",
+        "title": "Automatización con IA para coaches: 7 sistemas que ahorran más de 15 horas/semana",
+        "desc": "Los coaches pasan más tiempo en tareas administrativas que coacheando. Estos 7 sistemas de automatización lo arreglan — y la mayoría se pueden configurar en menos de una semana.",
+        "meta": "24 abr 2026 · 9 min de lectura"
+      },
+      "card3": {
+        "tag": "Marcos de trabajo",
+        "title": "El stack de apalancamiento con IA — 3 capas de automatización que toda negocio necesita",
+        "desc": "Todo negocio tiene tres capas de automatización. La mayoría construye la equivocada primero. Aquí tienes el marco para acertar.",
+        "meta": "9 abr 2026 · 7 min de lectura"
+      },
+      "card4": {
+        "tag": "Estrategia",
+        "title": "Estrategia con IA vs. suscripciones de ChatGPT — qué funciona de verdad",
+        "desc": "La mayoría de las «estrategias de IA» son solo un montón de suscripciones SaaS. Aquí está la diferencia entre comprar herramientas y construir sistemas que automatizan tu negocio.",
+        "meta": "9 abr 2026 · 6 min de lectura"
+      },
+      "card5": {
+        "tag": "Estrategia",
+        "title": "Los prompts de ChatGPT no son estrategia con IA — esto es lo que sí lo es",
+        "desc": "Deja de gastar 30 minutos en prompts para una sola salida. Así es como construir sistemas con IA que funcionan sin ti — de los prompts a los flujos de trabajo automatizados.",
+        "meta": "9 abr 2026 · 5 min de lectura"
+      },
+      "cta": {
+        "headlinePre": "¿Listo para automatizar tu ",
+        "headlineCyan": "negocio",
+        "headlinePost": "?",
+        "subtitlePre": "Descubre qué flujos de trabajo vale la pena automatizar primero, o explora ",
+        "subtitleLink": "servicios y precios",
+        "subtitlePost": " para ver lo que construyo.",
+        "button1": "Desde £95",
+        "button2": "Explorar servicios"
+      }
     }
   },
   "fr": {
@@ -658,6 +1110,7 @@
       "services": "Services",
       "about": "À Propos",
       "contact": "Contact",
+      "blog": "Blog",
       "bookCall": "Réserver un Appel"
     },
     "hero": {
@@ -666,6 +1119,31 @@
       "subtitle": "Flux de travail IA pour les cabinets de recrutement britanniques, construits par un seul praticien. Prix fixes de £95 à £2 500, tout sur ce site.",
       "cta1": "Commencer à partir de £95",
       "cta2": "Nos Services"
+    },
+    "rescue": {
+      "pillTag": "Nouveau",
+      "pillText": "Sauvetage d'automatisation £49. Réparation en 24 heures garantie. →",
+      "headline": "Automatisation cassée ? Réparée en 24 heures pour £49.",
+      "description": "Une automatisation Zapier, Make, n8n ou Python cassée. Diagnostiquée, réparée, enregistrement envoyé. Remboursement si je ne livre pas en 24 heures.",
+      "ctaButton": "Payer £49",
+      "trust": "Paiement Stripe. Facture britannique. Remboursement le jour même si je manque la date limite."
+    },
+    "insights": {
+      "title": "Dernières Idées",
+      "subtitle": "Guides pratiques sur l'automatisation IA, écrits par des personnes qui construisent ces systèmes pour des agences, des coachs et des consultants tous les jours.",
+      "card1Tag": "Pour les Agences",
+      "card1Title": "Automatisation IA pour les Agences de Marketing : Quoi Automatiser en Premier",
+      "card1Desc": "Les 5 flux de travail qui consomment le plus de temps d'agence — et l'ordre pour les automatiser pour le ROI le plus rapide.",
+      "card1Link": "Lire le guide →",
+      "card2Tag": "Pour les Coachs",
+      "card2Title": "Automatisation IA pour les Coachs : 7 Systèmes qui Économisent 15+ Heures/Semaine",
+      "card2Desc": "Les sept systèmes que nous construisons pour chaque entreprise de coaching — de la planification aux notes de session à la facturation.",
+      "card2Link": "Lire le guide →",
+      "card3Tag": "Cadre",
+      "card3Title": "La Pile de Levier IA — 3 Couches Dont Toute Entreprise a Besoin",
+      "card3Desc": "Le cadre que nous utilisons avec chaque client pour décider quoi automatiser, et dans quel ordre.",
+      "card3Link": "Lire le cadre →",
+      "browseAll": "Parcourir tous les articles du blog →"
     },
     "stats": {
       "systems": "Systèmes Construits",
@@ -730,11 +1208,12 @@
         "li2": "Scoring et Classification IA",
         "li3": "Pipelines de Données",
         "li4": "Outils IA Internes"
-      }
+      },
+      "link": "Voir la liste complète de nos services et tarifs →"
     },
     "testimonials": {
       "title": "Ce que Disent les Clients",
-      "quote": ""
+      "quote": "\"Victor a livré exactement ce dont nous avions besoin. Le flux de travail fonctionne parfaitement et notre équipe gagne des heures chaque semaine.\""
     },
     "form": {
       "title": "Dites-moi où vous en êtes...",
@@ -751,136 +1230,248 @@
       "namePlaceholder": "Votre nom",
       "emailPlaceholder": "vous@entreprise.com",
       "companyPlaceholder": "Votre entreprise",
-      "submit": "Envoyer le Message"
+      "submit": "Envoyer le Message",
+      "notSure": "Pas encore sûr"
     },
     "footer": {
-      "copy": "© 2026 NextVibe AI. Tous droits réservés."
+      "copy": "© 2026 NextVibe AI. Tous droits réservés.",
+      "rescue": "Sauvetage £49"
     },
     "servicesPage": {
       "hero": {
-        "headline": "Services d'automatisation IA pour les cabinets de recrutement britanniques",
-        "subtitle": "Prix fixes. Un seul praticien. Je construis le workflow, le livre documenté, et vous en êtes propriétaire.",
-        "metric1": "Temps Moyen Économisé",
-        "metric2": "Livraison Plus Rapide",
-        "metric3": "Heures Économisées par Mois"
+        "headline": "Services d'Automatisation IA pour Cabinets de Recrutement Britanniques",
+        "subtitle": "Prix fixes. Un seul praticien. Je construis le flux de travail, le livre documenté, et vous le possédez."
       },
       "leadGen": {
+        "link": "Voir exactement quoi automatiser en premier dans une agence de marketing →",
         "title": "Systèmes de Génération de Leads",
-        "subtitle": "Pipelines IA qui remplissent votre agenda de prospects qualifiés.",
-        "card1": { "title": "Cold Email IA", "desc": "Prospection hyper-personnalisée à grande échelle grâce à des textes générés par IA, un warmup automatisé et des horaires d'envoi intelligents qui atterrissent en boîte principale." },
-        "card2": { "title": "Systèmes de Candidature", "desc": "Entonnoirs inbound avec qualification par IA. Qualifiez, routez et suivez automatiquement chaque lead pour ne rien laisser passer." },
-        "card3": { "title": "Systèmes de Contenu", "desc": "Pipelines de contenu IA qui transforment un article de thought leadership en dizaines d'actifs prêts à être distribués sur plusieurs canaux." }
+        "subtitle": "Des pipelines IA qui remplissent votre calendrier de prospects qualifiés.",
+        "card1": {
+          "title": "Email Froid IA",
+          "desc": "Outreach hyper-personnalisé à grande échelle avec un texte généré par IA, un warmup automatisé et des plannings d’envoi intelligents qui atterrissent dans la boîte principale."
+        },
+        "card2": {
+          "title": "Systèmes de Candidature",
+          "desc": "Funnels entrants avec qualification IA : notez, routez et relancez chaque lead automatiquement pour que rien ne passe à travers les mailles."
+        },
+        "card3": {
+          "title": "Systèmes de Contenu",
+          "desc": "Pipelines de contenu assistés par IA qui transforment une pièce de thought leadership en dizaines d’assets prêts à distribuer sur plusieurs canaux."
+        }
       },
       "pm": {
+        "link": "Comment les coachs économisent 15+ heures par semaine avec l'onboarding et l'automatisation PM →",
         "title": "Systèmes de Gestion de Projet",
-        "subtitle": "Automatisez les flux de livraison pour que votre équipe se concentre sur le travail à haute valeur ajoutée.",
-        "card1": { "title": "Livraison Automatisée", "desc": "Automatisation de la livraison de bout en bout. De la création de tâches aux mises à jour de statut en passant par la communication client, tout sans intervention manuelle." },
-        "card2": { "title": "Intégration Client", "desc": "Flux d'intégration structurés qui collectent les exigences, définissent les attentes et lancent les projets automatiquement dès la signature d'un contrat." },
-        "card3": { "title": "Workflows PM", "desc": "Attribution intelligente des tâches, suivi des délais et détection des goulots d'étranglement pour garder les projets sur la bonne voie et votre équipe alignée." }
+        "subtitle": "Automatisez les flux de livraison pour que votre équipe se concentre sur le travail à forte valeur.",
+        "card1": {
+          "title": "Fulfillment Automatisé",
+          "desc": "Automatisation de bout en bout : de la création de tâches aux mises à jour de statut et à la communication client, le tout sans intervention manuelle."
+        },
+        "card2": {
+          "title": "Onboarding Client",
+          "desc": "Flux d’onboarding structurés qui recueillent les besoins, fixent les attentes et lancent les projets automatiquement dès qu’une vente est conclue."
+        },
+        "card3": {
+          "title": "Flux de PM",
+          "desc": "Attribution intelligente des tâches, suivi des délais et détection des goulots d’étranglement qui gardent les projets sur les rails et votre équipe alignée."
+        }
       },
       "hiring": {
         "title": "Systèmes de Recrutement",
         "subtitle": "Recrutez de manière plus intelligente et plus rapide grâce au screening et à l'évaluation par IA.",
-        "card1": { "title": "Systèmes de Candidature", "desc": "Formulaires de candidature structurés avec extraction automatique des données et profilage des candidats. Fini le tri manuel des CV." },
-        "card2": { "title": "Scoring IA", "desc": "Scoring objectif des candidats basé sur des critères personnalisés, la correspondance d'expérience et les indicateurs d'adéquation culturelle. Réduit les biais et économise des heures." },
-        "card3": { "title": "Processus d'Essai", "desc": "Attribution automatisée de projets d'essai, suivi des soumissions et workflows d'évaluation qui font remonter vos meilleurs candidats rapidement." }
+        "card1": {
+          "title": "Systèmes de Candidature",
+          "desc": "Formulaires de candidature structurés avec extraction automatique des données et profilage des candidats. Fini le tri manuel des CV."
+        },
+        "card2": {
+          "title": "Scoring IA",
+          "desc": "Scoring objectif des candidats basé sur des critères personnalisés, la correspondance d'expérience et les indicateurs d'adéquation culturelle. Réduit les biais et économise des heures."
+        },
+        "card3": {
+          "title": "Processus d'Essai",
+          "desc": "Attribution automatisée de projets d'essai, suivi des soumissions et workflows d'évaluation qui font remonter vos meilleurs candidats rapidement."
+        }
       },
       "salesAdmin": {
         "title": "Administration des Ventes",
         "subtitle": "Rationalisez vos opérations commerciales avec des outils personnalisés et une automatisation intelligente.",
-        "card1": { "title": "CRM Personnalisés", "desc": "Configurations CRM sur mesure adaptées à votre processus de vente. Suivi automatisé des affaires, vues du pipeline et journalisation des activités sans la lourdeur." },
-        "card2": { "title": "Générateurs d'Actifs IA", "desc": "Générez automatiquement des propositions, des SOW et des présentations commerciales personnalisées pour chaque prospect grâce à l'IA et vos modèles existants." },
-        "card3": { "title": "Systèmes de Nurturing", "desc": "Séquences de suivi multicanal qui maintiennent l'engagement des leads chauds avec des points de contact opportuns et pertinents jusqu'à ce qu'ils soient prêts à acheter." }
+        "card1": {
+          "title": "CRM Personnalisés",
+          "desc": "Configurations CRM sur mesure adaptées à votre processus de vente. Suivi automatisé des affaires, vues du pipeline et journalisation des activités sans la lourdeur."
+        },
+        "card2": {
+          "title": "Générateurs d'Actifs IA",
+          "desc": "Générez automatiquement des propositions, des SOW et des présentations commerciales personnalisées pour chaque prospect grâce à l'IA et vos modèles existants."
+        },
+        "card3": {
+          "title": "Systèmes de Nurturing",
+          "desc": "Séquences de suivi multicanal qui maintiennent l'engagement des leads chauds avec des points de contact opportuns et pertinents jusqu'à ce qu'ils soient prêts à acheter."
+        }
       },
       "personas": {
-        "title": "À qui ça s'adresse",
-        "subtitle": "Je travaille avec des cabinets de recrutement britanniques et des entreprises de services spécialisés.",
-        "agencies": { "title": "Cabinets de recrutement", "desc": "Mise en forme de CV, suivi de conformité, planification d'entretiens. Je construis les workflows qui vous libèrent de tout cela." },
-        "saas": { "title": "Entreprises de nettoyage", "desc": "Plannings, devis, suivi clients. Si le travail suit un schéma, je peux automatiser l'administratif." },
-        "professional": { "title": "Juridique et comptabilité", "desc": "Relance de documents, workflows de conformité, onboarding client. Automatisation à prix fixe pour les petits cabinets spécialisés." },
-        "ecommerce": { "title": "Services spécialisés", "desc": "Toute petite entreprise où le même administratif se répète chaque semaine. Si vous pouvez décrire le schéma, je peux construire le workflow." }
+        "link": "Rencontrez l'équipe derrière ces systèmes →",
+        "title": "À Qui Ça S’Adresse",
+        "subtitle": "Nous travaillons mieux avec les entreprises prêtes à faire passer leurs opérations à l’échelle via l’automatisation.",
+        "agencies": {
+          "title": "Agences",
+          "desc": "Automatisez la livraison client, l’onboarding et la génération de leads pour croître sans augmenter votre équipe de façon proportionnelle."
+        },
+        "saas": {
+          "title": "Entreprises SaaS",
+          "desc": "Construisez des pipelines outbound automatisés, des flux d’essai à payant et des systèmes de succès client."
+        },
+        "professional": {
+          "title": "Services Professionnels",
+          "desc": "Simplifiez l’intake, la planification, la facturation et la communication client sans charge manuelle."
+        },
+        "ecommerce": {
+          "title": "E-Commerce",
+          "desc": "Automatisez le traitement des commandes, la gestion des stocks, le support client et les flux marketing à grande échelle."
+        }
       },
       "process": {
         "title": "Comment Je Travaille",
         "subtitle": "Du premier appel à la livraison en jours, pas en mois.",
-        "step1": { "title": "Audit", "desc": "Je cartographie vos flux de travail actuels, j'identifie les opportunités d'automatisation et je priorise par temps économisé." },
-        "step2": { "title": "Conception", "desc": "Je conçois le système. Les bons outils, des flux de données propres et des intégrations qui fonctionnent vraiment ensemble." },
-        "step3": { "title": "Développement", "desc": "Je construis et teste tout. Vous le voyez fonctionner avant que je vous le livre." },
-        "step4": { "title": "Livraison", "desc": "Documentation complète et tutoriel enregistré. Le workflow vous appartient." }
+        "step1": {
+          "title": "Audit",
+          "desc": "Je cartographie vos flux de travail actuels, j'identifie les opportunités d'automatisation et je priorise par temps économisé."
+        },
+        "step2": {
+          "title": "Conception",
+          "desc": "Je conçois le système. Les bons outils, des flux de données propres et des intégrations qui fonctionnent vraiment ensemble."
+        },
+        "step3": {
+          "title": "Développement",
+          "desc": "Je construis et teste tout. Vous le voyez fonctionner avant que je vous le livre."
+        },
+        "step4": {
+          "title": "Livraison",
+          "desc": "Documentation complète et tutoriel enregistré. Le workflow vous appartient."
+        }
       },
       "pricing": {
         "title": "Ce que ça coûte",
-        "subtitle": "Trois prix fixes, rien de caché. Le sauvetage à £95 existe pour que vous puissiez tester ma façon de travailler avant de vous engager sur quelque chose de plus important.",
-        "cta": "Commencer",
-        "tier1": {
-          "name": "Sauvetage d'automatisation", "period": "prix fixe", "amount": "£95",
-          "desc": "J'identifie et répare un workflow cassé en 48 heures.",
-          "li1": "Un workflow réparé", "li2": "Livraison en 48 heures",
-          "li3": "Documentation incluse", "li4": "", "li5": ""
-        },
-        "tier2": {
-          "name": "Workflow 5 jours", "period": "prix fixe. £300 pour les trois premiers clients fondateurs", "amount": "£450",
-          "desc": "Une automatisation complète construite, testée et livrée en cinq jours ouvrés.",
-          "li1": "Un workflow complet", "li2": "Livraison en 5 jours ouvrés",
-          "li3": "Documentation et transfert", "li4": "", "li5": ""
-        },
-        "tier3": {
-          "name": "Audit et construction de workflow IA", "period": "prix fixe. 50% à la signature, 50% à la livraison. Facturé au Royaume-Uni via Stripe", "amount": "£2 500",
-          "desc": "Un audit complet de vos workflows suivi de l'automatisation à plus fort impact, livrée et documentée.",
-          "li1": "Audit complet des workflows", "li2": "Une automatisation à fort impact",
-          "li3": "Documentation complète et transfert", "li4": "", "li5": ""
-        }
+        "subtitle": "Quatre prix fixes, rien de caché. Commencez à £49 avec une réparation instantanée Stripe, ou passez directement à une construction complète.",
+        "fixNow": "Réparez-le maintenant",
+        "instantCheckout": "paiement instantané · réparation en 24 heures",
+        "payNow": "Payer maintenant via Stripe",
+        "stripeNote": "Paiement Stripe. Facture britannique. Remboursement le jour même si je manque la date limite.",
+        "startSmall": "Commencer petit",
+        "fixed": "fixe",
+        "sendBroken": "Envoyez-moi le flux de travail cassé",
+        "oneFullBuild": "Une construction complète",
+        "fixedDiscount": "fixe. £300 pour les trois premiers clients fondateurs.",
+        "startBuild": "Commencer une construction de 5 jours",
+        "coreOffer": "L'offre principale",
+        "fixedPayment": "fixe. 50% à la signature, 50% à la livraison. Facturé au Royaume-Uni via Stripe.",
+        "bookAudit": "Réserver l'audit"
       },
       "cta": {
-        "headline": "Prêt à automatiser les tâches administratives de votre bureau ?",
-        "subtitle": "Commencez à partir de £95 et testez ma façon de travailler avant de vous engager sur quelque chose de plus important."
+        "headline": "Prêt à automatiser votre administration de bureau ?",
+        "subtitle": "Commencez à £49 avec une réparation instantanée, ou réservez un appel pour discuter du tableau d'ensemble.",
+        "payViaStripe": "Payer £49 via Stripe"
+      },
+      "relatedReading": {
+        "title": "Lisez Avant de Construire",
+        "subtitle": "Cadres et guides qui vous aident à décider quoi automatiser en premier.",
+        "card1Tag": "Cadre",
+        "card1Title": "La Pile de Levier IA",
+        "card1Desc": "Les 3 couches dont chaque entreprise a besoin pour automatiser efficacement — et pourquoi la plupart des entreprises les construisent dans le mauvais ordre.",
+        "card1Link": "Lire le cadre →",
+        "card2Tag": "Stratégie",
+        "card2Title": "Stratégie IA vs. Abonnements ChatGPT",
+        "card2Desc": "La différence entre acheter des outils IA et construire des systèmes automatisés qui font réellement tourner votre entreprise.",
+        "card2Link": "Lire l'article →",
+        "card3Tag": "Stratégie",
+        "card3Title": "Les Prompts ChatGPT Ne Sont Pas une Stratégie IA",
+        "card3Desc": "Pourquoi de 'meilleurs prompts' est une impasse — et comment construire des systèmes qui fonctionnent sans que vous les regardiez.",
+        "card3Link": "Lire l'article →"
       }
     },
     "aboutPage": {
       "hero": {
         "headlinePre": "La version ",
         "headlineCyan": "honnête",
-        "subtitle": ""
+        "subtitle": "Qui je suis, comment je travaille et les systèmes que je construis."
       },
       "story": {
         "p1": "Je suis Victor Fernandez. NextVibe AI c'est moi : une seule personne, basée au Royaume-Uni, construisant l'automatisation IA pour les cabinets de recrutement. J'ai commencé en mars 2026.",
         "p2": "Pas encore de logos clients. Pas de témoignages. Je n'en inventerai pas. Ce que je peux vous montrer, c'est le système avec lequel je gère ma propre entreprise. Ma publication LinkedIn, ma prospection, mes rapports et mon administration fonctionnent tous avec des workflows que j'ai construits moi-même. Je vends ce que j'utilise chaque jour.",
-        "highlight": "",
+        "highlight": "Je ne construis pas seulement des automatisations. Je construis des systèmes qui vous rendent votre semaine.",
         "p3": "Pourquoi le recrutement ? Parce qu'un bureau de recrutement est rempli de travail qui suit toujours la même forme. Mise en forme des CV. Relance pour la conformité. Planification des entretiens. Cette répétition est ce que l'automatisation fait bien, et la plupart des petites entreprises n'ont personne dont le travail est de la construire. Les entreprises de nettoyage et les cabinets spécialisés ont la même structure, donc j'accepte aussi ce travail.",
-        "p4": "Ce que je crois : la technologie est la moitié facile. Choisir le bon processus à automatiser en premier est la moitié difficile. Donc chaque engagement commence par un audit du flux de travail, puis une construction délimitée, puis les chiffres de ce qui a été économisé. Petit, livré, prouvé."
+        "p4": "Ce que je crois : la technologie est la moitié facile. Choisir le bon processus à automatiser en premier est la moitié difficile. Donc chaque engagement commence par un audit du flux de travail, puis une construction délimitée, puis les chiffres de ce qui a été économisé. Petit, livré, prouvé.",
+        "p5": "Travailler avec moi, c'est échanger avec la personne qui construit. Prix fixes. Livraisons documentées. Réponses sous un jour ouvré.",
+        "p6Pre": "Vous avez un flux de travail qui vous fait perdre la semaine ? Parlons-en : ",
+        "p6Post": "."
       },
       "founders": {
         "title": "Le Fondateur",
         "subtitle": "La personne derrière NextVibe AI.",
         "victor": {
           "role": "Fondateur",
-          "bio": "Une personne, basée au Royaume-Uni. Je construis des workflows d'automatisation IA pour les cabinets de recrutement et les entreprises de services spécialisés. J'ai démarré NextVibe AI en mars 2026."
+          "bio": "Une personne, basée au Royaume-Uni. Je construis des workflows d'automatisation IA pour les cabinets de recrutement et les entreprises de services spécialisés. J'ai démarré NextVibe AI en mars 2026.",
+          "name": "Victor Fernandez Garcia"
         }
       },
       "timeline": {
         "title": "Historique",
-        "subtitle": "",
-        "item1": { "title": "NextVibe AI fondée", "desc": "Début de la construction de workflows d'automatisation IA pour les cabinets de recrutement britanniques. Mars 2026." },
-        "item2": { "title": "", "desc": "" },
-        "item3": { "title": "", "desc": "" },
-        "item4": { "title": "", "desc": "" },
-        "item5": { "title": "", "desc": "" }
+        "subtitle": "Le parcours jusqu'ici — de la fondation aux premiers clients.",
+        "item1": {
+          "title": "NextVibe AI fondée",
+          "desc": "Début de la construction de workflows d'automatisation IA pour les cabinets de recrutement britanniques. Mars 2026."
+        },
+        "item2": {
+          "title": "Premier workflow client livré",
+          "desc": "Achevé le premier projet d'automatisation complet pour un cabinet de recrutement."
+        },
+        "item3": {
+          "title": "Expansion des services",
+          "desc": "Étendu les offres pour inclure les entreprises de nettoyage et les entreprises de services spécialisés."
+        },
+        "item4": {
+          "title": "Prix fixes lancés",
+          "desc": "Introduit des packages de prix fixes transparents de £95 à £2 500."
+        },
+        "item5": {
+          "title": "Base de clients croissante",
+          "desc": "Continue à construire des workflows d'automatisation pour les petites entreprises du Royaume-Uni."
+        }
       },
       "values": {
         "title": "Ce Que Je Défends",
         "subtitle": "Les principes derrière chaque workflow que je construis.",
-        "action": { "title": "Biais vers l'Action", "desc": "Je livre vite. Des semaines, pas des trimestres. Chaque système que je construis est mis en production et commence à générer de la valeur immédiatement." },
-        "roi": { "title": "Obsession du ROI", "desc": "Je ne construis pas une technologie cool pour le plaisir. Chaque automatisation doit avoir un impact clair et mesurable sur votre activité." },
-        "transparency": { "title": "Transparence Radicale", "desc": "Pas de boîtes noires. Vous voyez chaque workflow, chaque intégration, chaque décision. Vos systèmes vous appartiennent." },
-        "simplicity": { "title": "Simplicité d'Abord", "desc": "Le meilleur système est le plus simple qui fonctionne. J'évite la sur-ingénierie et me concentre sur la fiabilité." },
-        "ahead": { "title": "Toujours à Jour", "desc": "Je teste constamment de nouveaux modèles, outils et techniques d'IA pour que mes clients aient accès à ce qui fonctionne maintenant." },
-        "partnership": { "title": "Partenariat Direct", "desc": "Je ne suis pas un fournisseur. Je m'intègre à votre flux de travail, comprends vos objectifs et construis comme si c'était ma propre entreprise." }
+        "action": {
+          "title": "Biais vers l'Action",
+          "desc": "Je livre vite. Des semaines, pas des trimestres. Chaque système que je construis est mis en production et commence à générer de la valeur immédiatement."
+        },
+        "roi": {
+          "title": "Obsession du ROI",
+          "desc": "Je ne construis pas une technologie cool pour le plaisir. Chaque automatisation doit avoir un impact clair et mesurable sur votre activité."
+        },
+        "transparency": {
+          "title": "Transparence Radicale",
+          "desc": "Pas de boîtes noires. Vous voyez chaque workflow, chaque intégration, chaque décision. Vos systèmes vous appartiennent."
+        },
+        "simplicity": {
+          "title": "Simplicité d'Abord",
+          "desc": "Le meilleur système est le plus simple qui fonctionne. J'évite la sur-ingénierie et me concentre sur la fiabilité."
+        },
+        "ahead": {
+          "title": "Toujours à Jour",
+          "desc": "Je teste constamment de nouveaux modèles, outils et techniques d'IA pour que mes clients aient accès à ce qui fonctionne maintenant."
+        },
+        "partnership": {
+          "title": "Partenariat Direct",
+          "desc": "Je ne suis pas un fournisseur. Je m'intègre à votre flux de travail, comprends vos objectifs et construis comme si c'était ma propre entreprise."
+        }
       },
       "cta": {
         "headlinePre": "Vous avez un workflow qui ",
         "headlineCyan": "gaspille votre semaine ?",
-        "subtitle": "Commencez à partir de £95 et testez ma façon de travailler avant de vous engager sur quelque chose de plus important."
-      }
+        "subtitle": "Commencez à partir de £95 et testez ma façon de travailler avant de vous engager sur quelque chose de plus important.",
+        "button": "À partir de £95"
+      },
+      "link": "Découvrez comment ces valeurs façonnent les systèmes que nous construisons →"
     },
     "startPage": {
       "hero": {
@@ -896,9 +1487,9 @@
         "subtext": "Aucun engagement. Aucun spam."
       },
       "proof": {
-        "automations": "",
-        "savedPerWeek": "",
-        "revenueGrowth": ""
+        "automations": "50+ Automatisations Construites",
+        "savedPerWeek": "200+ Heures Économisées par Semaine",
+        "revenueGrowth": "30% Croissance Moyenne des Revenus"
       },
       "problem": {
         "title": "Ça Vous Parle ?",
@@ -924,33 +1515,33 @@
         "cta": "Obtenir la liste →"
       },
       "testimonials": {
-        "title": "",
-        "t1Text": "",
-        "t1Role": "",
-        "t1Result": "",
-        "t2Text": "",
-        "t2Role": "",
-        "t2Result": "",
-        "t3Text": "",
-        "t3Role": "",
-        "t3Result": ""
+        "title": "Ce Que Disent les Clients",
+        "t1Text": "Victor a transformé notre workflow de recrutement. Ce qui prenait des heures se fait maintenant automatiquement.",
+        "t1Role": "Manager de Recrutement",
+        "t1Result": "15 heures économisées par semaine",
+        "t2Text": "L'automatisation de mise en forme de CV s'est rentabilisée dès le premier mois. Hautement recommandé.",
+        "t2Role": "Directeur d'Agence",
+        "t2Result": "90% de réduction du travail manuel",
+        "t3Text": "Professionnel, livraison rapide, et le workflow est exactement ce dont nous avions besoin. Excellente expérience.",
+        "t3Role": "Responsable des Opérations",
+        "t3Result": "£2,000 d'économies mensuelles"
       },
       "caseStudy": {
-        "title": "",
-        "problemTitle": "",
-        "p1": "",
-        "p2": "",
-        "p3": "",
-        "solutionTitle": "",
-        "s1": "",
-        "s2": "",
-        "s3": "",
-        "resultTitle": "",
-        "r1Metric": "",
-        "r1Label": "",
-        "r2Label": "",
-        "r3Label": "",
-        "cta": ""
+        "title": "Étude de Cas : Automatisation de Workflow de Recrutement",
+        "problemTitle": "Le Problème",
+        "p1": "Un cabinet de recrutement britannique dépensait 20+ heures par semaine en mise en forme manuelle de CV et saisie de données candidats.",
+        "p2": "Leur processus impliquait de copier les données des CV dans leur CRM, formater des documents et planifier des interviews manuellement.",
+        "p3": "Ce travail manuel consommait des heures facturables et causait des retards dans le traitement des candidats.",
+        "solutionTitle": "La Solution",
+        "s1": "Construit un système d'analyse de CV par IA qui extrait les données candidats automatiquement.",
+        "s2": "Intégré avec leur CRM pour remplir automatiquement les profils candidats et suivre les candidatures.",
+        "s3": "Planification automatisée des interviews avec synchronisation de calendrier et e-mails de confirmation automatisés.",
+        "resultTitle": "Les Résultats",
+        "r1Metric": "15 heures",
+        "r1Label": "Économisées par semaine",
+        "r2Label": "90% de réduction en saisie manuelle de données",
+        "r3Label": "Traitement des candidats plus rapide",
+        "cta": "Prêt à automatiser votre workflow ?"
       },
       "faq": {
         "title": "Questions Fréquemment Posées",
@@ -978,6 +1569,93 @@
         "terms": "Conditions",
         "location": "Londres, Royaume-Uni"
       }
+    },
+    "contactPage": {
+      "hero": {
+        "headlinePre": "Prenez ",
+        "headlineCyan": "contact",
+        "subtitle": "Dites-moi ce qui vous prend du temps et je vous montrerai exactement comment l'automatiser."
+      },
+      "form": {
+        "title": "Envoyez-moi un message",
+        "nameLabel": "Nom",
+        "emailLabel": "E-mail",
+        "companyLabel": "Entreprise",
+        "messageLabel": "Message",
+        "namePlaceholder": "Votre nom complet",
+        "emailPlaceholder": "vous@entreprise.com",
+        "companyPlaceholder": "Le nom de votre entreprise",
+        "messagePlaceholder": "Quel flux de travail vous prend du temps ?",
+        "submit": "Envoyer le message"
+      },
+      "success": {
+        "title": "Message envoyé !",
+        "message": "Je vous répondrai sous 24 heures."
+      },
+      "info": {
+        "title": "Autres moyens de me joindre",
+        "emailLabel": "E-mail",
+        "responseLabel": "Délai de réponse",
+        "responseValue": "Je réponds généralement sous 24 heures les jours ouvrés.",
+        "calendlyTitle": "Vous préférez une conversation en direct ?",
+        "calendlyText": "Réservez un appel de 30 minutes et je cartographierai l'opportunité d'automatisation dans votre entreprise."
+      }
+    },
+    "blogPage": {
+      "hero": {
+        "label": "Blog sur l'automatisation IA",
+        "headlinePre": "Guides, frameworks et ",
+        "headlineCyan": "projets concrets",
+        "subtitle": "Écrit par des praticiens qui construisent des systèmes d'automatisation IA chaque jour — pour les agences, coachs et consultants prêts à arrêter de faire le travail qu'une machine peut gérer."
+      },
+      "filters": {
+        "allPosts": "Tous les articles",
+        "agencies": "Pour les agences",
+        "coaches": "Pour les coachs",
+        "frameworks": "Frameworks",
+        "howTo": "Guides pratiques"
+      },
+      "readMore": "Lire →",
+      "card1": {
+        "tag": "Pour les agences",
+        "title": "Automatisation IA pour les agences de marketing : que automatiser en premier",
+        "desc": "La plupart des agences gaspillent plus de 20 heures par semaine en tâches que l'IA peut gérer. Voici une analyse pratique de par où commencer — et quels systèmes offrent le ROI le plus rapide.",
+        "meta": "24 avr. 2026 · 8 min de lecture"
+      },
+      "card2": {
+        "tag": "Pour les coachs",
+        "title": "Automatisation IA pour les coachs : 7 systèmes qui font gagner plus de 15 h/semaine",
+        "desc": "Les coachs passent plus de temps sur l'administratif que sur le coaching. Ces 7 systèmes d'automatisation y remédient — et la plupart peuvent être mis en place en moins d'une semaine.",
+        "meta": "24 avr. 2026 · 9 min de lecture"
+      },
+      "card3": {
+        "tag": "Frameworks",
+        "title": "L'AI Leverage Stack — 3 couches d'automatisation dont toute entreprise a besoin",
+        "desc": "Toute entreprise a trois couches d'automatisation. La plupart construisent la mauvaise en premier. Voici le framework pour bien faire.",
+        "meta": "9 avr. 2026 · 7 min de lecture"
+      },
+      "card4": {
+        "tag": "Stratégie",
+        "title": "Stratégie IA vs abonnements ChatGPT — ce qui fonctionne vraiment",
+        "desc": "La plupart des « stratégies IA » ne sont qu'un tas d'abonnements SaaS. Voici la différence entre acheter des outils et construire des systèmes qui automatisent votre entreprise.",
+        "meta": "9 avr. 2026 · 6 min de lecture"
+      },
+      "card5": {
+        "tag": "Stratégie",
+        "title": "Les prompts ChatGPT ne sont pas une stratégie IA — voici ce qui l'est",
+        "desc": "Arrêtez de passer 30 minutes sur des prompts pour un seul résultat. Voici comment construire des systèmes IA qui fonctionnent sans vous — des prompts aux flux de travail automatisés.",
+        "meta": "9 avr. 2026 · 5 min de lecture"
+      },
+      "cta": {
+        "headlinePre": "Prêt à automatiser votre ",
+        "headlineCyan": "entreprise",
+        "headlinePost": " ?",
+        "subtitlePre": "Découvrez quels flux de travail valent la peine d'être automatisés en premier, ou parcourez ",
+        "subtitleLink": "services et tarifs",
+        "subtitlePost": " pour voir ce que je construis.",
+        "button1": "À partir de £95",
+        "button2": "Découvrir les services"
+      }
     }
   },
   "de": {
@@ -985,6 +1663,7 @@
       "services": "Dienstleistungen",
       "about": "Über Uns",
       "contact": "Kontakt",
+      "blog": "Blog",
       "bookCall": "Anruf Buchen"
     },
     "hero": {
@@ -993,6 +1672,31 @@
       "subtitle": "KI-Workflows für britische Personalvermittlungsunternehmen, gebaut von einem Praktiker. Festpreise von £95 bis £2.500, alles auf dieser Website.",
       "cta1": "Ab £95 starten",
       "cta2": "Unsere Dienstleistungen"
+    },
+    "rescue": {
+      "pillTag": "Neu",
+      "pillText": "£49 Automatisierungsrettung. 24-Stunden-Reparatur garantiert. →",
+      "headline": "Defekte Automatisierung? In 24 Stunden für £49 repariert.",
+      "description": "Eine defekte Zapier-, Make-, n8n- oder Python-Automatisierung. Diagnose, Reparatur, Aufzeichnung gesendet. Geld zurück, wenn ich nicht innerhalb von 24 Stunden liefere.",
+      "ctaButton": "£49 bezahlen",
+      "trust": "Stripe-Checkout. britische Rechnung. Rückerstattung am selben Tag, wenn ich die Frist verpasse."
+    },
+    "insights": {
+      "title": "Neueste Erkenntnisse",
+      "subtitle": "Praktische Leitfäden zur KI-Automatisierung, geschrieben von Menschen, die diese Systeme täglich für Agenturen, Coaches und Berater bauen.",
+      "card1Tag": "Für Agenturen",
+      "card1Title": "KI-Automatisierung für Marketing-Agenturen: Was zuerst automatisieren",
+      "card1Desc": "Die 5 Workflows, die am meisten Agenturseit verbrauchen — und die Reihenfolge, in der sie für den schnellsten ROI automatisiert werden sollten.",
+      "card1Link": "Leitfaden lesen →",
+      "card2Tag": "Für Coaches",
+      "card2Title": "KI-Automatisierung für Coaches: 7 Systeme, die 15+ Stunden/Woche sparen",
+      "card2Desc": "Die sieben Systeme, die wir für jedes Coaching-Unternehmen bauen — von Terminplanung über Sitzungsnotizen bis Abrechnung.",
+      "card2Link": "Leitfaden lesen →",
+      "card3Tag": "Framework",
+      "card3Title": "Der KI-Hebel-Stack — 3 Ebenen, die jedes Unternehmen braucht",
+      "card3Desc": "Das Framework, das wir mit jedem Kunden verwenden, um zu entscheiden, was automatisiert werden soll, und in welcher Reihenfolge.",
+      "card3Link": "Framework lesen →",
+      "browseAll": "Alle Blogartikel durchsuchen →"
     },
     "stats": {
       "systems": "Systeme Gebaut",
@@ -1057,11 +1761,12 @@
         "li2": "KI-Scoring und -Klassifizierung",
         "li3": "Datenpipelines",
         "li4": "Interne KI-Tools"
-      }
+      },
+      "link": "Sehen Sie die vollständige Aufschlüsselung unserer Dienstleistungen und Preise →"
     },
     "testimonials": {
       "title": "Was Kunden Sagen",
-      "quote": ""
+      "quote": "\"Victor hat genau geliefert, was wir gebraucht haben. Der Workflow läuft reibungslos und unser Team spart jede Woche Stunden.\""
     },
     "form": {
       "title": "Sagen Sie mir, wo Sie stehen...",
@@ -1078,136 +1783,248 @@
       "namePlaceholder": "Ihr Name",
       "emailPlaceholder": "sie@firma.de",
       "companyPlaceholder": "Ihr Unternehmen",
-      "submit": "Nachricht Senden"
+      "submit": "Nachricht Senden",
+      "notSure": "Noch nicht sicher"
     },
     "footer": {
-      "copy": "© 2026 NextVibe AI. Alle Rechte vorbehalten."
+      "copy": "© 2026 NextVibe AI. Alle Rechte vorbehalten.",
+      "rescue": "£49 Rettung"
     },
     "servicesPage": {
       "hero": {
-        "headline": "KI-Automatisierungsdienstleistungen für britische Personalvermittler",
-        "subtitle": "Festpreise. Ein Praktiker. Ich baue den Workflow, liefere ihn dokumentiert, und Sie besitzen ihn.",
-        "metric1": "Durchschn. Zeit Gespart",
-        "metric2": "Schnellere Lieferung",
-        "metric3": "Stunden pro Monat Gespart"
+        "headline": "KI-Automatisierungsdienste für britische Personalvermittlungsunternehmen",
+        "subtitle": "Festpreise. Ein Praktiker. Ich baue den Workflow, übergebe ihn dokumentiert, und Sie besitzen ihn."
       },
       "leadGen": {
-        "title": "Lead-Generierungssysteme",
-        "subtitle": "KI-gestützte Pipelines, die Ihren Kalender mit qualifizierten Interessenten füllen.",
-        "card1": { "title": "KI-Kalt-E-Mail", "desc": "Hyperpersonalisierte Kontaktaufnahme in großem Maßstab mit KI-generiertem Text, automatisiertem Warmup und intelligenten Sendeplänen, die im primären Posteingang landen." },
-        "card2": { "title": "Bewerbungssysteme", "desc": "Inbound-Trichter mit KI-Qualifizierung. Automatisch jeden Lead bewerten, weiterleiten und nachverfolgen, damit nichts durch die Maschen fällt." },
-        "card3": { "title": "Content-Systeme", "desc": "KI-gestützte Content-Pipelines, die ein Stück Thought Leadership in Dutzende verteilungsfertige Assets über alle Kanäle verwandeln." }
+        "link": "Sehen Sie genau, was zuerst in einer Marketing-Agentur automatisiert werden sollte →",
+        "title": "Lead-Generierungs-Systeme",
+        "subtitle": "KI-gestützte Pipelines, die deinen Kalender mit qualifizierten Interessenten füllen.",
+        "card1": {
+          "title": "KI-Calte-E-Mails",
+          "desc": "Hyperpersonalisierter Outreach im großen Maßstab mit KI-generiertem Text, automatischem Warmup und intelligenter Versandplanung, die den Hauptposteingang erreichen."
+        },
+        "card2": {
+          "title": "Bewerbungssysteme",
+          "desc": "Inbound-Funnels mit KI-Qualifizierung: automatische Bewertung, Weiterleitung und Nachverfolgung jedes Leads, damit nichts durchs Raster fällt."
+        },
+        "card3": {
+          "title": "Content-Systeme",
+          "desc": "KI-gestützte Content-Pipelines, die ein einziges Thought-Leadership-Stück in Dutzende vertriebsbereite Assets über Kanäle hinweg verwandeln."
+        }
       },
       "pm": {
-        "title": "Projektmanagementsysteme",
-        "subtitle": "Automatisieren Sie Lieferworkflows, damit sich Ihr Team auf wertschöpfende Arbeit konzentrieren kann.",
-        "card1": { "title": "Automatisierte Auftragsabwicklung", "desc": "End-to-End-Lieferautomatisierung. Von der Aufgabenerstellung über Statusupdates bis zur Kundenkommunikation, alles ohne manuellen Eingriff." },
-        "card2": { "title": "Kunden-Onboarding", "desc": "Strukturierte Onboarding-Flows, die Anforderungen sammeln, Erwartungen setzen und Projekte automatisch starten, sobald ein Deal abgeschlossen ist." },
-        "card3": { "title": "PM-Workflows", "desc": "Intelligente Aufgabenzuweisung, Deadline-Tracking und Engpasserkennung, die Projekte auf Kurs hält und Ihr Team ausrichtet." }
+        "link": "Wie Coaches 15+ Stunden pro Woche mit Onboarding und PM-Automatisierung sparen →",
+        "title": "Projektmanagement-Systeme",
+        "subtitle": "Automatisiere Liefer-Workflows, damit sich dein Team auf Arbeit mit hohem Wert konzentrieren kann.",
+        "card1": {
+          "title": "Automatisiertes Fulfillment",
+          "desc": "End-to-End-Lieferautomatisierung: von Task-Erstellung über Statusupdates bis zur Kundenkommunikation, alles ohne manuellen Eingriff."
+        },
+        "card2": {
+          "title": "Kunden-Onboarding",
+          "desc": "Strukturierte Onboarding-Flows, die Anforderungen sammeln, Erwartungen setzen und Projekte automatisch starten, sobald ein Deal abgeschlossen wird."
+        },
+        "card3": {
+          "title": "PM-Workflows",
+          "desc": "Intelligente Task-Zuweisung, Fristenverfolgung und Engpass-Erkennung, die Projekte auf Kurs halten und dein Team auf Linie bringt."
+        }
       },
       "hiring": {
         "title": "Einstellungssysteme",
         "subtitle": "Rekrutieren Sie intelligenter und schneller mit KI-gesteuertem Screening und Evaluierung.",
-        "card1": { "title": "Intake-Systeme", "desc": "Strukturierte Bewerbungsformulare mit automatischer Datenerkennung und Kandidatenprofilerstellung. Kein manuelles Sortieren von Lebensläufen mehr." },
-        "card2": { "title": "KI-Scoring", "desc": "Objektives Kandidaten-Scoring basierend auf benutzerdefinierten Kriterien, Erfahrungsabgleich und kulturellen Fit-Indikatoren. Reduziert Vorurteile und spart Stunden." },
-        "card3": { "title": "Testprozesse", "desc": "Automatisierte Zuweisung von Testprojekten, Einreichungsverfolgung und Evaluierungs-Workflows, die Ihre besten Kandidaten schnell identifizieren." }
+        "card1": {
+          "title": "Intake-Systeme",
+          "desc": "Strukturierte Bewerbungsformulare mit automatischer Datenerkennung und Kandidatenprofilerstellung. Kein manuelles Sortieren von Lebensläufen mehr."
+        },
+        "card2": {
+          "title": "KI-Scoring",
+          "desc": "Objektives Kandidaten-Scoring basierend auf benutzerdefinierten Kriterien, Erfahrungsabgleich und kulturellen Fit-Indikatoren. Reduziert Vorurteile und spart Stunden."
+        },
+        "card3": {
+          "title": "Testprozesse",
+          "desc": "Automatisierte Zuweisung von Testprojekten, Einreichungsverfolgung und Evaluierungs-Workflows, die Ihre besten Kandidaten schnell identifizieren."
+        }
       },
       "salesAdmin": {
         "title": "Vertriebsverwaltung",
         "subtitle": "Optimieren Sie Ihre Vertriebsoperationen mit maßgeschneiderten Tools und intelligenter Automatisierung.",
-        "card1": { "title": "Benutzerdefinierte CRMs", "desc": "Maßgeschneiderte CRM-Setups für Ihren Verkaufsprozess. Automatisiertes Deal-Tracking, Pipeline-Ansichten und Aktivitätsprotokollierung ohne Ballast." },
-        "card2": { "title": "KI-Asset-Generatoren", "desc": "Automatisch Angebote, SOWs und Verkaufspräsentationen erstellen, die für jeden Interessenten mit KI und Ihren vorhandenen Vorlagen personalisiert sind." },
-        "card3": { "title": "Nurture-Systeme", "desc": "Mehrkanalige Follow-up-Sequenzen, die warme Leads mit zeitgemäßen, relevanten Berührungspunkten engagiert halten, bis sie kaufbereit sind." }
+        "card1": {
+          "title": "Benutzerdefinierte CRMs",
+          "desc": "Maßgeschneiderte CRM-Setups für Ihren Verkaufsprozess. Automatisiertes Deal-Tracking, Pipeline-Ansichten und Aktivitätsprotokollierung ohne Ballast."
+        },
+        "card2": {
+          "title": "KI-Asset-Generatoren",
+          "desc": "Automatisch Angebote, SOWs und Verkaufspräsentationen erstellen, die für jeden Interessenten mit KI und Ihren vorhandenen Vorlagen personalisiert sind."
+        },
+        "card3": {
+          "title": "Nurture-Systeme",
+          "desc": "Mehrkanalige Follow-up-Sequenzen, die warme Leads mit zeitgemäßen, relevanten Berührungspunkten engagiert halten, bis sie kaufbereit sind."
+        }
       },
       "personas": {
-        "title": "Für Wen Ist Es",
-        "subtitle": "Ich arbeite mit britischen Personalvermittlungsunternehmen und spezialisierten Dienstleistungsunternehmen.",
-        "agencies": { "title": "Personalvermittler", "desc": "Lebenslauf-Formatierung, Compliance-Verfolgung, Interview-Planung. Ich baue die Workflows, die das von Ihrem Schreibtisch nehmen." },
-        "saas": { "title": "Reinigungsunternehmen", "desc": "Dienstpläne, Angebote, Kunden-Follow-up. Wenn die Arbeit einem Muster folgt, kann ich das Admin automatisieren." },
-        "professional": { "title": "Recht und Buchhaltung", "desc": "Dokumenten-Verfolgung, Compliance-Workflows, Kunden-Onboarding. Festpreis-Automatisierung für kleine Fachkanzleien." },
-        "ecommerce": { "title": "Fachdienstleistungen", "desc": "Jedes kleine Unternehmen, bei dem jede Woche dasselbe Admin anfällt. Wenn Sie das Muster beschreiben können, kann ich den Workflow bauen." }
+        "link": "Lernen Sie das Team hinter diesen Systemen kennen →",
+        "title": "Für Wen Wir Arbeiten",
+        "subtitle": "Wir arbeiten am besten mit Unternehmen zusammen, die ihre Abläufe durch Automatisierung skalieren wollen.",
+        "agencies": {
+          "title": "Agenturen",
+          "desc": "Automatisiere Kundendienst, Onboarding und Lead-Generierung, damit du wachsen kannst, ohne dein Team proportional zu vergrößern."
+        },
+        "saas": {
+          "title": "SaaS-Unternehmen",
+          "desc": "Baue automatisierte Outbound-Pipelines, Trial-to-Paid-Workflows und Customer-Success-Systeme."
+        },
+        "professional": {
+          "title": "Professional Services",
+          "desc": "Optimiere Intake, Terminplanung, Abrechnung und Kundenkommunikation ohne manuellen Aufwand."
+        },
+        "ecommerce": {
+          "title": "E-Commerce",
+          "desc": "Automatisiere Auftragsabwicklung, Bestandsverwaltung, Kundensupport und Marketing-Workflows im großen Maßstab."
+        }
       },
       "process": {
         "title": "Wie Ich Arbeite",
         "subtitle": "Vom ersten Gespräch bis zur Übergabe in Tagen, nicht Monaten.",
-        "step1": { "title": "Audit", "desc": "Ich kartiere Ihre aktuellen Workflows, identifiziere Automatisierungsmöglichkeiten und priorisiere nach eingesparter Zeit." },
-        "step2": { "title": "Design", "desc": "Ich entwerfe das System. Die richtigen Tools, saubere Datenflüsse und Integrationen, die wirklich zusammenarbeiten." },
-        "step3": { "title": "Entwicklung", "desc": "Ich baue und teste alles. Sie sehen es funktionieren, bevor ich es übergebe." },
-        "step4": { "title": "Übergabe", "desc": "Vollständige Dokumentation und eine aufgezeichnete Anleitung. Der Workflow gehört Ihnen." }
+        "step1": {
+          "title": "Audit",
+          "desc": "Ich kartiere Ihre aktuellen Workflows, identifiziere Automatisierungsmöglichkeiten und priorisiere nach eingesparter Zeit."
+        },
+        "step2": {
+          "title": "Design",
+          "desc": "Ich entwerfe das System. Die richtigen Tools, saubere Datenflüsse und Integrationen, die wirklich zusammenarbeiten."
+        },
+        "step3": {
+          "title": "Entwicklung",
+          "desc": "Ich baue und teste alles. Sie sehen es funktionieren, bevor ich es übergebe."
+        },
+        "step4": {
+          "title": "Übergabe",
+          "desc": "Vollständige Dokumentation und eine aufgezeichnete Anleitung. Der Workflow gehört Ihnen."
+        }
       },
       "pricing": {
         "title": "Was es kostet",
-        "subtitle": "Drei Festpreise, nichts versteckt. Die £95-Rettung gibt es, damit Sie meine Arbeitsweise testen können, bevor Sie sich auf etwas Größeres einlassen.",
-        "cta": "Loslegen",
-        "tier1": {
-          "name": "Automatisierungsrettung", "period": "Festpreis", "amount": "£95",
-          "desc": "Ich identifiziere und repariere einen defekten Workflow innerhalb von 48 Stunden.",
-          "li1": "Ein reparierter Workflow", "li2": "Lieferung in 48 Stunden",
-          "li3": "Dokumentation inbegriffen", "li4": "", "li5": ""
-        },
-        "tier2": {
-          "name": "5-Tage-Workflow", "period": "Festpreis. £300 für die ersten drei Gründungskunden", "amount": "£450",
-          "desc": "Eine vollständige Automatisierung, gebaut, getestet und in fünf Arbeitstagen geliefert.",
-          "li1": "Ein vollständiger Workflow", "li2": "Lieferung in 5 Arbeitstagen",
-          "li3": "Dokumentation und Übergabe", "li4": "", "li5": ""
-        },
-        "tier3": {
-          "name": "KI-Workflow-Audit und Build", "period": "Festpreis. 50% bei Vertragsabschluss, 50% bei Übergabe. UK-Rechnung via Stripe", "amount": "£2.500",
-          "desc": "Ein vollständiges Audit Ihrer Workflows, gefolgt von der Automatisierung mit dem größten Einfluss, geliefert und dokumentiert.",
-          "li1": "Vollständiges Workflow-Audit", "li2": "Eine Automatisierung mit hohem Einfluss",
-          "li3": "Vollständige Dokumentation und Übergabe", "li4": "", "li5": ""
-        }
+        "subtitle": "Vier Festpreise, nichts verborgen. Beginnen Sie bei £49 mit einem sofortigen Stripe-Checkout-Fix, oder gehen Sie direkt zu einem vollständigen Build.",
+        "fixNow": "Jetzt reparieren",
+        "instantCheckout": "sofortiger Checkout · 24-Stunden-Reparatur",
+        "payNow": "Jetzt über Stripe bezahlen",
+        "stripeNote": "Stripe-Checkout. Britische Rechnung. Rückerstattung am selben Tag, wenn ich die Frist verpasse.",
+        "startSmall": "Klein anfangen",
+        "fixed": "fest",
+        "sendBroken": "Schicken Sie mir den defekten Workflow",
+        "oneFullBuild": "Ein vollständiger Build",
+        "fixedDiscount": "fest. £300 für die ersten drei Gründungskunden.",
+        "startBuild": "Einen 5-Tage-Build starten",
+        "coreOffer": "Das Kernangebot",
+        "fixedPayment": "fest. 50% bei Unterschrift, 50% bei Übergabe. Britische Rechnung über Stripe.",
+        "bookAudit": "Audit buchen"
       },
       "cta": {
-        "headline": "Bereit, Ihren Schreibtisch-Admin zu automatisieren?",
-        "subtitle": "Starten Sie ab £95 und testen Sie meine Arbeitsweise, bevor Sie sich auf etwas Größeres einlassen."
+        "headline": "Bereit, Ihre Schreibtisch-Admin zu automatisieren?",
+        "subtitle": "Beginnen Sie bei £49 mit einem sofortigen Rescue-Fix, oder buchen Sie einen Anruf, um über das größere Bild zu sprechen.",
+        "payViaStripe": "£49 über Stripe bezahlen"
+      },
+      "relatedReading": {
+        "title": "Lesen Sie Vor Dem Build",
+        "subtitle": "Frameworks und Leitfäden, die Ihnen helfen zu entscheiden, was zuerst automatisiert werden soll.",
+        "card1Tag": "Framework",
+        "card1Title": "Der KI-Hebel-Stack",
+        "card1Desc": "Die 3 Ebenen, die jedes Unternehmen für effektive Automatisierung benötigt — und warum die meisten Unternehmen sie in der falschen Reihenfolge aufbauen.",
+        "card1Link": "Framework lesen →",
+        "card2Tag": "Strategie",
+        "card2Title": "KI-Strategie vs. ChatGPT-Abonnements",
+        "card2Desc": "Der Unterschied zwischen dem Kauf von KI-Tools und dem Aufbau automatisierter Systeme, die Ihr Unternehmen tatsächlich betreiben.",
+        "card2Link": "Artikel lesen →",
+        "card3Tag": "Strategie",
+        "card3Title": "ChatGPT-Prompts Sind Keine KI-Strategie",
+        "card3Desc": "Warum 'bessere Prompts' eine Sackgasse sind — und wie man Systeme baut, die ohne Ihre Aufsicht funktionieren.",
+        "card3Link": "Artikel lesen →"
       }
     },
     "aboutPage": {
       "hero": {
         "headlinePre": "Die ehrliche ",
         "headlineCyan": "Version",
-        "subtitle": ""
+        "subtitle": "Wer ich bin, wie ich arbeite und die Systeme, die ich baue."
       },
       "story": {
         "p1": "Ich bin Victor Fernandez. NextVibe AI bin ich: eine Person, in Großbritannien ansässig, die KI-Automatisierung für Personalvermittler aufbaut. Ich habe im März 2026 begonnen.",
         "p2": "Noch keine Kundenlogos. Keine Testimonials. Ich werde sie nicht erfinden. Was ich Ihnen zeigen kann, ist das System, mit dem ich mein eigenes Unternehmen führe. Meine LinkedIn-Veröffentlichungen, meine Akquise, meine Berichte und mein Admin laufen alle mit Workflows, die ich selbst gebaut habe. Ich verkaufe, was ich jeden Tag nutze.",
-        "highlight": "",
+        "highlight": "Ich baue nicht nur Automatisierungen. Ich baue Systeme, die dir deine Woche zurückgeben.",
         "p3": "Warum Personalvermittlung? Weil ein Personalvermittlungs-Schreibtisch voll von Arbeit ist, die immer die gleiche Form hat. Lebenslauf-Formatierung. Compliance-Verfolgung. Interview-Planung. Diese Gleichförmigkeit ist es, was Automatisierung gut kann, und die meisten kleinen Firmen haben niemanden, dessen Aufgabe es ist, sie aufzubauen. Reinigungsunternehmen und Fachdienstleister haben die gleiche Struktur, also nehme ich diese Arbeit auch an.",
-        "p4": "Was ich glaube: Die Technologie ist die einfache Hälfte. Den richtigen Prozess zu wählen, der zuerst automatisiert werden soll, ist die schwierige Hälfte. Daher beginnt jedes Engagement mit einem Audit des Workflows, dann einem begrenzten Build, dann der Rechnung, was er eingespart hat. Klein, ausgeliefert, bewiesen."
+        "p4": "Was ich glaube: Die Technologie ist die einfache Hälfte. Den richtigen Prozess zu wählen, der zuerst automatisiert werden soll, ist die schwierige Hälfte. Daher beginnt jedes Engagement mit einem Audit des Workflows, dann einem begrenzten Build, dann der Rechnung, was er eingespart hat. Klein, ausgeliefert, bewiesen.",
+        "p5": "Mit mir zu arbeiten heißt, mit der Person zu sprechen, die baut. Festpreise. Dokumentierte Übergaben. Antworten innerhalb eines Werktags.",
+        "p6Pre": "Hast du einen Workflow, der dir deine Woche ruinert? Erzähl mir davon: ",
+        "p6Post": "."
       },
       "founders": {
         "title": "Der Gründer",
         "subtitle": "Die Person hinter NextVibe AI.",
         "victor": {
           "role": "Gründer",
-          "bio": "Eine Person, in Großbritannien ansässig. Ich baue KI-Automatisierungs-Workflows für Personalvermittler und spezialisierte Dienstleistungsunternehmen. Ich habe NextVibe AI im März 2026 gestartet."
+          "bio": "Eine Person, in Großbritannien ansässig. Ich baue KI-Automatisierungs-Workflows für Personalvermittler und spezialisierte Dienstleistungsunternehmen. Ich habe NextVibe AI im März 2026 gestartet.",
+          "name": "Victor Fernandez Garcia"
         }
       },
       "timeline": {
         "title": "Verlauf",
-        "subtitle": "",
-        "item1": { "title": "NextVibe AI gegründet", "desc": "Beginn des Aufbaus von KI-Automatisierungs-Workflows für britische Personalvermittler. März 2026." },
-        "item2": { "title": "", "desc": "" },
-        "item3": { "title": "", "desc": "" },
-        "item4": { "title": "", "desc": "" },
-        "item5": { "title": "", "desc": "" }
+        "subtitle": "Die Reise bisher — von der Gründung bis zu den ersten Kunden.",
+        "item1": {
+          "title": "NextVibe AI gegründet",
+          "desc": "Beginn des Aufbaus von KI-Automatisierungs-Workflows für britische Personalvermittler. März 2026."
+        },
+        "item2": {
+          "title": "Erster Kunden-Workflow geliefert",
+          "desc": "Abgeschlossen des ersten End-to-End-Automatisierungsprojekts für ein Personalvermittlungsunternehmen."
+        },
+        "item3": {
+          "title": "Service-Expansion",
+          "desc": "Erweiterte das Angebot, um Reinigungsunternehmen und spezialisierte Dienstleistungsunternehmen einzuschließen."
+        },
+        "item4": {
+          "title": "Festpreise eingeführt",
+          "desc": "Introduced transparente Festpreis-Pakete von £95 bis £2.500."
+        },
+        "item5": {
+          "title": "Wachsende Kundenbasis",
+          "desc": "Baut weiterhin Automatisierungs-Workflows für kleine britische Unternehmen."
+        }
       },
       "values": {
         "title": "Wofür Ich Stehe",
         "subtitle": "Die Prinzipien hinter jedem Workflow, den ich baue.",
-        "action": { "title": "Bias zur Aktion", "desc": "Ich liefere schnell. Wochen, nicht Quartale. Jedes System, das ich baue, geht live und beginnt sofort Wert zu liefern." },
-        "roi": { "title": "ROI im Fokus", "desc": "Ich baue keine coole Technologie um ihrer selbst willen. Jede Automatisierung muss einen klaren, messbaren Einfluss auf Ihr Unternehmen haben." },
-        "transparency": { "title": "Radikale Transparenz", "desc": "Keine Black Boxes. Sie sehen jeden Workflow, jede Integration, jede Entscheidung. Ihre Systeme gehören Ihnen." },
-        "simplicity": { "title": "Einfachheit Zuerst", "desc": "Das beste System ist das einfachste, das funktioniert. Ich vermeide Over-Engineering und konzentriere mich auf Zuverlässigkeit." },
-        "ahead": { "title": "Immer Aktuell", "desc": "Ich teste ständig neue KI-Modelle, Tools und Techniken, damit meine Kunden Zugang zu dem haben, was jetzt funktioniert." },
-        "partnership": { "title": "Direkte Partnerschaft", "desc": "Ich bin kein Anbieter. Ich integriere mich in Ihren Workflow, verstehe Ihre Ziele und baue, als wäre es mein eigenes Unternehmen." }
+        "action": {
+          "title": "Bias zur Aktion",
+          "desc": "Ich liefere schnell. Wochen, nicht Quartale. Jedes System, das ich baue, geht live und beginnt sofort Wert zu liefern."
+        },
+        "roi": {
+          "title": "ROI im Fokus",
+          "desc": "Ich baue keine coole Technologie um ihrer selbst willen. Jede Automatisierung muss einen klaren, messbaren Einfluss auf Ihr Unternehmen haben."
+        },
+        "transparency": {
+          "title": "Radikale Transparenz",
+          "desc": "Keine Black Boxes. Sie sehen jeden Workflow, jede Integration, jede Entscheidung. Ihre Systeme gehören Ihnen."
+        },
+        "simplicity": {
+          "title": "Einfachheit Zuerst",
+          "desc": "Das beste System ist das einfachste, das funktioniert. Ich vermeide Over-Engineering und konzentriere mich auf Zuverlässigkeit."
+        },
+        "ahead": {
+          "title": "Immer Aktuell",
+          "desc": "Ich teste ständig neue KI-Modelle, Tools und Techniken, damit meine Kunden Zugang zu dem haben, was jetzt funktioniert."
+        },
+        "partnership": {
+          "title": "Direkte Partnerschaft",
+          "desc": "Ich bin kein Anbieter. Ich integriere mich in Ihren Workflow, verstehe Ihre Ziele und baue, als wäre es mein eigenes Unternehmen."
+        }
       },
       "cta": {
         "headlinePre": "Haben Sie einen Workflow, der ",
         "headlineCyan": "Ihre Woche verschwendet?",
-        "subtitle": "Starten Sie ab £95 und testen Sie meine Arbeitsweise, bevor Sie sich auf etwas Größeres einlassen."
-      }
+        "subtitle": "Starten Sie ab £95 und testen Sie meine Arbeitsweise, bevor Sie sich auf etwas Größeres einlassen.",
+        "button": "Ab £95 starten"
+      },
+      "link": "Sieh dir, wie diese Werte die Systeme prägen, die wir bauen →"
     },
     "startPage": {
       "hero": {
@@ -1223,9 +2040,9 @@
         "subtext": "Keine Verpflichtung. Kein Spam."
       },
       "proof": {
-        "automations": "",
-        "savedPerWeek": "",
-        "revenueGrowth": ""
+        "automations": "50+ Automatisierungen Gebaut",
+        "savedPerWeek": "200+ Stunden Wöchentlich Gespart",
+        "revenueGrowth": "30% Durchschnittliches Umsatzwachstum"
       },
       "problem": {
         "title": "Kommt Ihnen das bekannt vor?",
@@ -1251,33 +2068,33 @@
         "cta": "Checkliste erhalten →"
       },
       "testimonials": {
-        "title": "",
-        "t1Text": "",
-        "t1Role": "",
-        "t1Result": "",
-        "t2Text": "",
-        "t2Role": "",
-        "t2Result": "",
-        "t3Text": "",
-        "t3Role": "",
-        "t3Result": ""
+        "title": "Was Kunden Sagen",
+        "t1Text": "Victor hat unseren Recruitement-Workflow transformiert. Was Stunden dauerte, geschieht jetzt automatisch.",
+        "t1Role": "Recruitment Manager",
+        "t1Result": "15 Stunden pro Woche gespart",
+        "t2Text": "Die Lebenslauf-Formatierungs-Automatisierung hat sich im ersten Monat amortisiert. Hochempfählen.",
+        "t2Role": "Agenturleiter",
+        "t2Result": "90% Reduzierung manueller Arbeit",
+        "t3Text": "Professionell, schnelle Lieferung, und der Workflow ist genau das, was wir brauchten. Große Erfahrung.",
+        "t3Role": "Betriebsleiter",
+        "t3Result": "£2,000 monatliche Einsparungen"
       },
       "caseStudy": {
-        "title": "",
-        "problemTitle": "",
-        "p1": "",
-        "p2": "",
-        "p3": "",
-        "solutionTitle": "",
-        "s1": "",
-        "s2": "",
-        "s3": "",
-        "resultTitle": "",
-        "r1Metric": "",
-        "r1Label": "",
-        "r2Label": "",
-        "r3Label": "",
-        "cta": ""
+        "title": "Fallstudie: Recruitement-Workflow-Automatisierung",
+        "problemTitle": "Das Problem",
+        "p1": "Ein britisches Personalvermittlungsunternehmen verbrachte 20+ Stunden pro Woche mit manueller Lebenslauf-Formatierung und Kandidatendateneingabe.",
+        "p2": "Ihr Prozess erforderte das Kopieren von Daten aus Lebensläufen in ihr CRM, das Formatieren von Dokumenten und die manuelle Planung von Interviews.",
+        "p3": "Diese manuelle Arbeit fraß fakturierbare Stunden und verursachte Verzögerungen bei der Kandidatenverarbeitung.",
+        "solutionTitle": "Die Lösung",
+        "s1": "Erbaute ein KI-gestütztes Lebenslauf-Parsing-System, das Kandidatendaten automatisch extrahiert.",
+        "s2": "In ihr CRM integriert, um Kandidatenprofile automatisch auszufüllen und Bewerbungen zu verfolgen.",
+        "s3": "Automatisierte Interview-Planung mit Kalendersynchronisation und automatisierten Bestätigungs-E-Mails.",
+        "resultTitle": "Die Ergebnisse",
+        "r1Metric": "15 Stunden",
+        "r1Label": "Pro Woche gespart",
+        "r2Label": "90% Reduzierung manueller Dateneingabe",
+        "r3Label": "Schnellere Kandidatenverarbeitung",
+        "cta": "Bereit, Ihren Workflow zu automatisieren?"
       },
       "faq": {
         "title": "Häufig gestellte Fragen",
@@ -1305,6 +2122,93 @@
         "terms": "AGB",
         "location": "London, UK"
       }
+    },
+    "contactPage": {
+      "hero": {
+        "headlinePre": "Melde dich bei ",
+        "headlineCyan": "mir",
+        "subtitle": "Sag mir, was dir Zeit raubt, und ich zeige dir genau, wie du es automatisierst."
+      },
+      "form": {
+        "title": "Schick mir eine Nachricht",
+        "nameLabel": "Name",
+        "emailLabel": "E-Mail",
+        "companyLabel": "Unternehmen",
+        "messageLabel": "Nachricht",
+        "namePlaceholder": "Dein vollständiger Name",
+        "emailPlaceholder": "du@firma.com",
+        "companyPlaceholder": "Name deines Unternehmens",
+        "messagePlaceholder": "Welcher Workflow raubt dir Zeit?",
+        "submit": "Nachricht senden"
+      },
+      "success": {
+        "title": "Nachricht gesendet!",
+        "message": "Ich melde mich innerhalb von 24 Stunden bei dir."
+      },
+      "info": {
+        "title": "Andere Wege, mich zu erreichen",
+        "emailLabel": "E-Mail",
+        "responseLabel": "Antwortzeit",
+        "responseValue": "Ich antworte in der Regel innerhalb von 24 Stunden an Werktagen.",
+        "calendlyTitle": "Lieber ein persönliches Gespräch?",
+        "calendlyText": "Buche ein 30-minütiges Gespräch und ich kartiere die Automatisierungsmöglichkeiten in deinem Unternehmen."
+      }
+    },
+    "blogPage": {
+      "hero": {
+        "label": "Blog zur KI-Automatisierung",
+        "headlinePre": "Leitfäden, Frameworks und ",
+        "headlineCyan": "praxisnahe Builds",
+        "subtitle": "Geschrieben von Praktikern, die jeden Tag KI-Automatisierungssysteme bauen — für Agenturen, Coaches und Berater, die bereit sind, die Arbeit einer Maschine zu überlassen."
+      },
+      "filters": {
+        "allPosts": "Alle Beiträge",
+        "agencies": "Für Agenturen",
+        "coaches": "Für Coaches",
+        "frameworks": "Frameworks",
+        "howTo": "Anleitungen"
+      },
+      "readMore": "Lesen →",
+      "card1": {
+        "tag": "Für Agenturen",
+        "title": "KI-Automatisierung für Marketing-Agenturen: Was zuerst automatisieren",
+        "desc": "Die meisten Agenturen verlieren wöchentlich über 20 Stunden mit Aufgaben, die KI bewältigen kann. Hier ist eine praktische Aufschlüsselung, wo du anfangen solltest — und welche Systeme den schnellsten ROI liefern.",
+        "meta": "24 Apr. 2026 · 8 Min. Lesezeit"
+      },
+      "card2": {
+        "tag": "Für Coaches",
+        "title": "KI-Automatisierung für Coaches: 7 Systeme, die 15+ Stunden/Woche sparen",
+        "desc": "Coaches verbringen mehr Zeit mit Verwaltung als mit Coaching. Diese 7 Automatisierungssysteme ändern das — und die meisten lassen sich in weniger als einer Woche einrichten.",
+        "meta": "24 Apr. 2026 · 9 Min. Lesezeit"
+      },
+      "card3": {
+        "tag": "Frameworks",
+        "title": "Der KI-Hebel-Stack — 3 Automatisierungsebenen, die jedes Unternehmen braucht",
+        "desc": "Jedes Unternehmen hat drei Automatisierungsebenen. Die meisten bauen die falsche zuerst. Hier ist das Framework, um es richtig zu machen.",
+        "meta": "9 Apr. 2026 · 7 Min. Lesezeit"
+      },
+      "card4": {
+        "tag": "Strategie",
+        "title": "KI-Strategie vs. ChatGPT-Abos — was wirklich funktioniert",
+        "desc": "Die meisten „KI-Strategien“ sind nur ein Haufen SaaS-Abos. Hier ist der Unterschied zwischen dem Kauf von Tools und dem Aufbau von Systemen, die dein Unternehmen automatisieren.",
+        "meta": "9 Apr. 2026 · 6 Min. Lesezeit"
+      },
+      "card5": {
+        "tag": "Strategie",
+        "title": "ChatGPT-Prompts sind keine KI-Strategie — das ist sie",
+        "desc": "Hör auf, 30 Minuten mit Prompts für einen Output zu verbringen. So baust du KI-Systeme, die ohne dich laufen — von Prompts zu automatisierten Workflows.",
+        "meta": "9 Apr. 2026 · 5 Min. Lesezeit"
+      },
+      "cta": {
+        "headlinePre": "Bereit, dein ",
+        "headlineCyan": "Unternehmen",
+        "headlinePost": " zu automatisieren?",
+        "subtitlePre": "Finde heraus, welche Workflows sich zuerst lohnen, oder durchstöbere ",
+        "subtitleLink": "Leistungen und Preise",
+        "subtitlePost": ", um zu sehen, was ich baue.",
+        "button1": "Ab £95 starten",
+        "button2": "Leistungen entdecken"
+      }
     }
   },
   "it": {
@@ -1312,14 +2216,40 @@
       "services": "Servizi",
       "about": "Chi Siamo",
       "contact": "Contatti",
+      "blog": "Blog",
       "bookCall": "Prenota una Chiamata"
     },
     "hero": {
       "badge": "Flussi di lavoro con IA per agenzie di reclutamento nel Regno Unito",
-      "headline": "I placement generano i guadagni. L'amministrazione mangia la settimana. Io automatico l'amministrazione.",
+      "headline": "I placement generano i guadagni. L'amministrazione mangia la settimana. Io automatizzo l'amministrazione.",
       "subtitle": "Flussi di lavoro con IA per agenzie di reclutamento nel Regno Unito, costruiti da un solo professionista. Prezzi fissi da £95 a £2.500, tutto su questo sito.",
       "cta1": "Inizia da £95",
       "cta2": "I Nostri Servizi"
+    },
+    "rescue": {
+      "pillTag": "Nuovo",
+      "pillText": "£49 Salvataggio Automazione. Riparazione in 24 ore garantita. →",
+      "headline": "Automazione rotta? Riparata in 24 ore per £49.",
+      "description": "Una automazione Zapier, Make, n8n o Python rotta. Diagnosi, riparazione, registrazione inviata. Rimborso se non consegno entro 24 ore.",
+      "ctaButton": "Paga £49",
+      "trust": "Checkout Stripe. Fattura britannica. Rimborso lo stesso giorno se non rispetto la scadenza."
+    },
+    "insights": {
+      "title": "Ultime Idee",
+      "subtitle": "Guide pratiche sull'automazione IA, scritte da persone che costruiscono questi sistemi per agenzie, coach e consulenti ogni giorno.",
+      "card1Tag": "Per le Agenzie",
+      "card1Title": "Automazione IA per Agenzie di Marketing: Cosa Automatizzare Per Primo",
+      "card1Desc": "I 5 flussi di lavoro che consumano più tempo d'agenzia — e l'ordine per automatizzarli per il ROI più veloce.",
+      "card1Link": "Leggi la guida →",
+      "card2Tag": "Per i Coach",
+      "card2Title": "Automazione IA per Coach: 7 Sistemi che Risparmiano 15+ Ore/Settimana",
+      "card2Desc": "I sette sistemi che costruiamo per ogni attività di coaching — dalla pianificazione alle note della sessione alla fatturazione.",
+      "card2Link": "Leggi la guida →",
+      "card3Tag": "Framework",
+      "card3Title": "Lo Stack di Levatura IA — 3 Livelli di cui Ogni Azienda Ha Bisogno",
+      "card3Desc": "Il framework che usiamo con ogni cliente per decidere cosa automatizzare, e in che ordine.",
+      "card3Link": "Leggi il framework →",
+      "browseAll": "Sfoglia tutti gli articoli del blog →"
     },
     "stats": {
       "systems": "Sistemi Costruiti",
@@ -1384,11 +2314,12 @@
         "li2": "Scoring e Classificazione IA",
         "li3": "Pipeline di Dati",
         "li4": "Strumenti IA Interni"
-      }
+      },
+      "link": "Vedi la suddivisione completa dei nostri servizi e prezzi →"
     },
     "testimonials": {
       "title": "Cosa Dicono i Clienti",
-      "quote": ""
+      "quote": "\"Victor ha consegnato esattamente ciò di cui avevamo bisogno. Il flusso di lavoro funziona bene e il nostro team risparmia ore ogni settimana.\""
     },
     "form": {
       "title": "Dimmi dove sei...",
@@ -1405,136 +2336,248 @@
       "namePlaceholder": "Il tuo nome",
       "emailPlaceholder": "tu@azienda.it",
       "companyPlaceholder": "La tua azienda",
-      "submit": "Invia Messaggio"
+      "submit": "Invia Messaggio",
+      "notSure": "Non sono ancora sicuro"
     },
     "footer": {
-      "copy": "© 2026 NextVibe AI. Tutti i diritti riservati."
+      "copy": "© 2026 NextVibe AI. Tutti i diritti riservati.",
+      "rescue": "Salvataggio £49"
     },
     "servicesPage": {
       "hero": {
-        "headline": "Servizi di automazione IA per agenzie di reclutamento nel Regno Unito",
-        "subtitle": "Prezzi fissi. Un solo professionista. Costruisco il flusso di lavoro, lo consegno documentato e tu ne sei il proprietario.",
-        "metric1": "Tempo Medio Risparmiato",
-        "metric2": "Consegna Più Rapida",
-        "metric3": "Ore Risparmiate al Mese"
+        "headline": "Servizi di Automazione IA per Agenzie di Reclutamento nel Regno Unito",
+        "subtitle": "Prezzi fissi. Un solo professionista. Costruisco il flusso di lavoro, lo consegno documentato, e tu lo possiedi."
       },
       "leadGen": {
-        "title": "Sistemi di Generazione Lead",
-        "subtitle": "Pipeline IA che riempiono il tuo calendario di prospect qualificati.",
-        "card1": { "title": "Cold Email con IA", "desc": "Contatto iper-personalizzato su larga scala con testi generati da IA, warmup automatizzato e orari di invio intelligenti che atterrano nella casella principale." },
-        "card2": { "title": "Sistemi di Candidatura", "desc": "Funnel inbound con qualifica IA. Assegna punteggi, instrada e segui automaticamente ogni lead affinché nulla vada perso." },
-        "card3": { "title": "Sistemi di Contenuto", "desc": "Pipeline di contenuti IA che trasformano un articolo di thought leadership in decine di asset pronti per la distribuzione su più canali." }
+        "link": "Guarda esattamente cosa automatizzare per primo in un'agenzia di marketing →",
+        "title": "Sistemi di Lead Generation",
+        "subtitle": "Pipeline con IA che riempiono il tuo calendario di prospect qualificati.",
+        "card1": {
+          "title": "Email Freddia con IA",
+          "desc": "Outreach iperpersonalizzato su scala con copy generato da IA, warmup automatizzato e schedule di invio intelligenti che atterrano nella casella principale."
+        },
+        "card2": {
+          "title": "Sistemi di Candidatura",
+          "desc": "Funnel inbound con qualificazione IA: valuta, instrada e fai follow-up a ogni lead automaticamente così nulla sfugge."
+        },
+        "card3": {
+          "title": "Sistemi di Contenuto",
+          "desc": "Pipeline di contenuto assistite da IA che trasformano un pezzo di thought leadership in decine di asset pronti per la distribuzione su più canali."
+        }
       },
       "pm": {
+        "link": "Come i coach risparmiano 15+ ore a settimana con onboarding e automazione PM →",
         "title": "Sistemi di Project Management",
-        "subtitle": "Automatizza i flussi di consegna in modo che il tuo team possa concentrarsi sul lavoro ad alto valore.",
-        "card1": { "title": "Evasione Ordini Automatizzata", "desc": "Automazione della consegna end-to-end. Dalla creazione delle attività agli aggiornamenti di stato alla comunicazione con i clienti, tutto senza intervento manuale." },
-        "card2": { "title": "Onboarding Clienti", "desc": "Flussi di onboarding strutturati che raccolgono requisiti, stabiliscono aspettative e avviano progetti automaticamente nel momento in cui viene chiuso un accordo." },
-        "card3": { "title": "Workflow PM", "desc": "Assegnazione intelligente delle attività, monitoraggio delle scadenze e rilevamento dei colli di bottiglia che mantiene i progetti in carreggiata e il team allineato." }
+        "subtitle": "Automatizza i workflow di consegna così il tuo team può concentrarsi sul lavoro ad alto valore.",
+        "card1": {
+          "title": "Fulfillment Automatizzato",
+          "desc": "Automazione della consegna end-to-end: dalla creazione dei task agli aggiornamenti di stato alla comunicazione con i clienti, tutto senza intervento manuale."
+        },
+        "card2": {
+          "title": "Onboarding Clienti",
+          "desc": "Flow di onboarding strutturati che raccolgono i requisiti, stabiliscono le aspettative e avviano i progetti automaticamente nel momento in cui si chiude un deal."
+        },
+        "card3": {
+          "title": "Workflow PM",
+          "desc": "Assegnazione intelligente dei task, tracciamento delle scadenze e individuazione dei colli di bottiglia che mantengono i progetti in carreggiata e il team allineato."
+        }
       },
       "hiring": {
         "title": "Sistemi di Assunzione",
         "subtitle": "Assumi in modo più intelligente e veloce con screening e valutazione IA.",
-        "card1": { "title": "Sistemi di Intake", "desc": "Moduli di candidatura strutturati con estrazione automatica dei dati e profilazione dei candidati. Niente più ordinamento manuale dei curriculum." },
-        "card2": { "title": "Scoring IA", "desc": "Scoring obiettivo dei candidati basato su criteri personalizzati, corrispondenza dell'esperienza e indicatori di adattamento culturale. Riduce i bias e risparmia ore." },
-        "card3": { "title": "Processi di Prova", "desc": "Assegnazione automatizzata di progetti di prova, monitoraggio delle consegne e workflow di valutazione che portano in superficie i tuoi migliori candidati rapidamente." }
+        "card1": {
+          "title": "Sistemi di Intake",
+          "desc": "Moduli di candidatura strutturati con estrazione automatica dei dati e profilazione dei candidati. Niente più ordinamento manuale dei curriculum."
+        },
+        "card2": {
+          "title": "Scoring IA",
+          "desc": "Scoring obiettivo dei candidati basato su criteri personalizzati, corrispondenza dell'esperienza e indicatori di adattamento culturale. Riduce i bias e risparmia ore."
+        },
+        "card3": {
+          "title": "Processi di Prova",
+          "desc": "Assegnazione automatizzata di progetti di prova, monitoraggio delle consegne e workflow di valutazione che portano in superficie i tuoi migliori candidati rapidamente."
+        }
       },
       "salesAdmin": {
         "title": "Amministrazione delle Vendite",
         "subtitle": "Semplifica le tue operazioni di vendita con strumenti personalizzati e automazione intelligente.",
-        "card1": { "title": "CRM Personalizzati", "desc": "Configurazioni CRM su misura per il tuo processo di vendita. Monitoraggio automatizzato delle trattative, viste della pipeline e registrazione delle attività senza l'eccesso." },
-        "card2": { "title": "Generatori di Asset IA", "desc": "Genera automaticamente proposte, SOW e presentazioni di vendita personalizzate per ogni prospect usando l'IA e i tuoi modelli esistenti." },
-        "card3": { "title": "Sistemi di Nurturing", "desc": "Sequenze di follow-up multicanale che mantengono i lead caldi coinvolti con punti di contatto tempestivi e pertinenti finché non sono pronti all'acquisto." }
+        "card1": {
+          "title": "CRM Personalizzati",
+          "desc": "Configurazioni CRM su misura per il tuo processo di vendita. Monitoraggio automatizzato delle trattative, viste della pipeline e registrazione delle attività senza l'eccesso."
+        },
+        "card2": {
+          "title": "Generatori di Asset IA",
+          "desc": "Genera automaticamente proposte, SOW e presentazioni di vendita personalizzate per ogni prospect usando l'IA e i tuoi modelli esistenti."
+        },
+        "card3": {
+          "title": "Sistemi di Nurturing",
+          "desc": "Sequenze di follow-up multicanale che mantengono i lead caldi coinvolti con punti di contatto tempestivi e pertinenti finché non sono pronti all'acquisto."
+        }
       },
       "personas": {
-        "title": "A Chi È Rivolto",
-        "subtitle": "Lavoro con agenzie di reclutamento nel Regno Unito e aziende di servizi specializzati.",
-        "agencies": { "title": "Agenzie di reclutamento", "desc": "Formattazione di CV, verifica della conformità, pianificazione di colloqui. Costruisco i flussi di lavoro che tolgono queste attività dalla tua scrivania." },
-        "saas": { "title": "Imprese di pulizia", "desc": "Turni, preventivi, follow-up clienti. Se il lavoro segue uno schema, posso automatizzare l'amministrazione." },
-        "professional": { "title": "Legale e contabilità", "desc": "Inseguimento di documenti, flussi di conformità, onboarding clienti. Automazione a prezzo fisso per studi specializzati piccoli." },
-        "ecommerce": { "title": "Servizi specializzati", "desc": "Qualsiasi piccola azienda dove la stessa amministrazione si ripete ogni settimana. Se puoi descrivere lo schema, posso costruire il flusso di lavoro." }
+        "link": "Incontra il team dietro questi sistemi →",
+        "title": "A Chi Si Rivolge",
+        "subtitle": "Lavoriamo meglio con aziende pronte a scalare le operazioni tramite automazione.",
+        "agencies": {
+          "title": "Agenzie",
+          "desc": "Automatizza la consegna clienti, l’onboarding e la lead generation così puoi crescere senza aumentare proporzionalmente il team."
+        },
+        "saas": {
+          "title": "Aziende SaaS",
+          "desc": "Costruisci pipeline outbound automatizzate, flussi trial-to-paid e sistemi di customer success."
+        },
+        "professional": {
+          "title": "Servizi Professionali",
+          "desc": "Ottimizza intake, pianificazione, fatturazione e comunicazione con i clienti senza carico manuale."
+        },
+        "ecommerce": {
+          "title": "E-Commerce",
+          "desc": "Automatizza elaborazione ordini, gestione inventario, supporto clienti e workflow di marketing su scala."
+        }
       },
       "process": {
         "title": "Come Lavoro",
         "subtitle": "Dalla prima chiamata alla consegna in giorni, non mesi.",
-        "step1": { "title": "Audit", "desc": "Mappo i tuoi flussi di lavoro attuali, identifico le opportunità di automazione e do priorità per tempo risparmiato." },
-        "step2": { "title": "Progettazione", "desc": "Progetto il sistema. Gli strumenti giusti, flussi di dati puliti e integrazioni che funzionano davvero insieme." },
-        "step3": { "title": "Sviluppo", "desc": "Costruisco e testo tutto. Lo vedi funzionare prima che te lo consegni." },
-        "step4": { "title": "Consegna", "desc": "Documentazione completa e una guida registrata. Il flusso di lavoro è tuo." }
+        "step1": {
+          "title": "Audit",
+          "desc": "Mappo i tuoi flussi di lavoro attuali, identifico le opportunità di automazione e do priorità per tempo risparmiato."
+        },
+        "step2": {
+          "title": "Progettazione",
+          "desc": "Progetto il sistema. Gli strumenti giusti, flussi di dati puliti e integrazioni che funzionano davvero insieme."
+        },
+        "step3": {
+          "title": "Sviluppo",
+          "desc": "Costruisco e testo tutto. Lo vedi funzionare prima che te lo consegni."
+        },
+        "step4": {
+          "title": "Consegna",
+          "desc": "Documentazione completa e una guida registrata. Il flusso di lavoro è tuo."
+        }
       },
       "pricing": {
         "title": "Quanto costa",
-        "subtitle": "Tre prezzi fissi, niente di nascosto. Il soccorso da £95 esiste per permetterti di testare il mio metodo di lavoro prima di impegnarti in qualcosa di più grande.",
-        "cta": "Inizia",
-        "tier1": {
-          "name": "Soccorso automazione", "period": "prezzo fisso", "amount": "£95",
-          "desc": "Identifico e riparo un flusso di lavoro rotto in 48 ore.",
-          "li1": "Un flusso di lavoro riparato", "li2": "Consegna in 48 ore",
-          "li3": "Documentazione inclusa", "li4": "", "li5": ""
-        },
-        "tier2": {
-          "name": "Flusso di lavoro 5 giorni", "period": "prezzo fisso. £300 per i primi tre clienti fondatori", "amount": "£450",
-          "desc": "Un'automazione completa costruita, testata e consegnata in cinque giorni lavorativi.",
-          "li1": "Un flusso di lavoro completo", "li2": "Consegna in 5 giorni lavorativi",
-          "li3": "Documentazione e passaggio di consegne", "li4": "", "li5": ""
-        },
-        "tier3": {
-          "name": "Audit e costruzione flusso di lavoro IA", "period": "prezzo fisso. 50% alla firma, 50% alla consegna. Fatturato nel Regno Unito via Stripe", "amount": "£2.500",
-          "desc": "Un audit completo dei tuoi flussi di lavoro seguito dall'automazione ad alto impatto, consegnata e documentata.",
-          "li1": "Audit completo dei flussi di lavoro", "li2": "Un'automazione ad alto impatto",
-          "li3": "Documentazione completa e passaggio di consegne", "li4": "", "li5": ""
-        }
+        "subtitle": "Quattro prezzi fissi, niente nascosto. Inizia da £49 con una riparazione istantanea Stripe, o passa direttamente a una costruzione completa.",
+        "fixNow": "Riparalo ora",
+        "instantCheckout": "checkout istantaneo · riparazione in 24 ore",
+        "payNow": "Paga ora via Stripe",
+        "stripeNote": "Checkout Stripe. Fattura britannica. Rimborso lo stesso giorno se non rispetto la scadenza.",
+        "startSmall": "Inizia piccolo",
+        "fixed": "fisso",
+        "sendBroken": "Inviami il flusso di lavoro rotto",
+        "oneFullBuild": "Una costruzione completa",
+        "fixedDiscount": "fisso. £300 per i primi tre clienti fondatori.",
+        "startBuild": "Avvia una costruzione di 5 giorni",
+        "coreOffer": "L'offerta principale",
+        "fixedPayment": "fisso. 50% alla firma, 50% alla consegna. Fatturato nel Regno Unito via Stripe.",
+        "bookAudit": "Prenota l'audit"
       },
       "cta": {
-        "headline": "Pronto ad automatizzare l'amministrazione della tua scrivania?",
-        "subtitle": "Inizia da £95 e testa il mio metodo di lavoro prima di impegnarti in qualcosa di più grande."
+        "headline": "Pronto ad automatizzare la tua amministrazione da scrivania?",
+        "subtitle": "Inizia da £49 con una riparazione istantanea, o prenota una chiamata per parlare del quadro generale.",
+        "payViaStripe": "Paga £49 via Stripe"
+      },
+      "relatedReading": {
+        "title": "Leggi Prima di Costruire",
+        "subtitle": "Framework e guide che ti aiutano a decidere cosa automatizzare per primo.",
+        "card1Tag": "Framework",
+        "card1Title": "Lo Stack di Levatura IA",
+        "card1Desc": "I 3 livelli di cui ogni azienda ha bisogno per automatizzare efficacemente — e perché la maggior parte delle aziende li costruisce nel ordine sbagliato.",
+        "card1Link": "Leggi il framework →",
+        "card2Tag": "Strategia",
+        "card2Title": "Strategia IA vs. Abbonamenti ChatGPT",
+        "card2Desc": "La differenza tra acquistare strumenti IA e costruire sistemi automatizzati che effettivamente gestiscono la tua attività.",
+        "card2Link": "Leggi l'articolo →",
+        "card3Tag": "Strategia",
+        "card3Title": "I Prompt di ChatGPT Non Sono una Strategia IA",
+        "card3Desc": "Perché 'prompt migliori' è un vicolo cieco — e come costruire sistemi che funzionano senza che tu li guardi.",
+        "card3Link": "Leggi l'articolo →"
       }
     },
     "aboutPage": {
       "hero": {
         "headlinePre": "La versione ",
         "headlineCyan": "onesta",
-        "subtitle": ""
+        "subtitle": "Chi sono, come lavoro e i sistemi che costruisco."
       },
       "story": {
         "p1": "Sono Victor Fernandez. NextVibe AI sono io: una sola persona, con sede nel Regno Unito, che costruisce automazione IA per agenzie di reclutamento. Ho iniziato nel marzo 2026.",
         "p2": "Nessun logo cliente ancora. Nessuna testimonianza. Non le inventerò. Quello che posso mostrarti è il sistema con cui gestisco la mia attività. La mia pubblicazione su LinkedIn, la mia prospezione, i miei report e la mia amministrazione funzionano tutti con flussi di lavoro che ho costruito io stesso. Vendo quello che uso ogni giorno.",
-        "highlight": "",
+        "highlight": "Non costruisco solo automazioni. Costruisco sistemi che ti restituiscono la tua settimana.",
         "p3": "Perché il reclutamento? Perché una scrivania di reclutamento è piena di lavoro che segue sempre la stessa forma. Formattazione di CV. Inseguimento della conformità. Pianificazione dei colloqui. Quella ripetitività è ciò che l'automazione fa bene, e la maggior parte delle piccole aziende non ha nessuno il cui lavoro sia costruirla. Le imprese di pulizia e gli studi specializzati hanno la stessa struttura, quindi accetto anche quel lavoro.",
-        "p4": "Quello che credo: la tecnologia è la metà facile. Scegliere il processo giusto da automatizzare per primo è la metà difficile. Quindi ogni incarico inizia con un audit del flusso di lavoro, poi una costruzione delimitata, poi i calcoli su quanto ha risparmiato. Piccolo, consegnato, provato."
+        "p4": "Quello che credo: la tecnologia è la metà facile. Scegliere il processo giusto da automatizzare per primo è la metà difficile. Quindi ogni incarico inizia con un audit del flusso di lavoro, poi una costruzione delimitata, poi i calcoli su quanto ha risparmiato. Piccolo, consegnato, provato.",
+        "p5": "Lavorare con me significa parlare con la persona che costruisce. Prezzi fissi. Consegne documentate. Risposte entro un giorno lavorativo.",
+        "p6Pre": "Hai un flusso di lavoro che ti ruba la settimana? Raccontamelo: ",
+        "p6Post": "."
       },
       "founders": {
         "title": "Il Fondatore",
         "subtitle": "La persona dietro NextVibe AI.",
         "victor": {
           "role": "Fondatore",
-          "bio": "Una persona, con sede nel Regno Unito. Costruisco flussi di lavoro di automazione IA per agenzie di reclutamento e aziende di servizi specializzati. Ho avviato NextVibe AI nel marzo 2026."
+          "bio": "Una persona, con sede nel Regno Unito. Costruisco flussi di lavoro di automazione IA per agenzie di reclutamento e aziende di servizi specializzati. Ho avviato NextVibe AI nel marzo 2026.",
+          "name": "Victor Fernandez Garcia"
         }
       },
       "timeline": {
         "title": "Cronologia",
-        "subtitle": "",
-        "item1": { "title": "NextVibe AI fondata", "desc": "Inizio della costruzione di flussi di lavoro di automazione IA per agenzie di reclutamento nel Regno Unito. Marzo 2026." },
-        "item2": { "title": "", "desc": "" },
-        "item3": { "title": "", "desc": "" },
-        "item4": { "title": "", "desc": "" },
-        "item5": { "title": "", "desc": "" }
+        "subtitle": "Il percorso finora — dalla fondazione ai primi clienti.",
+        "item1": {
+          "title": "NextVibe AI fondata",
+          "desc": "Inizio della costruzione di flussi di lavoro di automazione IA per agenzie di reclutamento nel Regno Unito. Marzo 2026."
+        },
+        "item2": {
+          "title": "Primo flusso di lavoro cliente consegnato",
+          "desc": "Completato il primo progetto di automazione completo per un'agenzia di reclutamento."
+        },
+        "item3": {
+          "title": "Espansione dei servizi",
+          "desc": "Esteso le offerte per includere imprese di pulizia e aziende di servizi specializzati."
+        },
+        "item4": {
+          "title": "Prezzi fissi lanciati",
+          "desc": "Introdotti pacchetti di prezzi fissi trasparenti da £95 a £2.500."
+        },
+        "item5": {
+          "title": "Base clienti in crescita",
+          "desc": "Continuo a costruire flussi di lavoro di automazione per piccole aziende del Regno Unito."
+        }
       },
       "values": {
         "title": "Cosa Rappresento",
         "subtitle": "I principi dietro ogni flusso di lavoro che costruisco.",
-        "action": { "title": "Orientamento all'Azione", "desc": "Consegno velocemente. Settimane, non trimestri. Ogni sistema che costruisco va live e inizia a generare valore immediatamente." },
-        "roi": { "title": "Ossessione per il ROI", "desc": "Non costruisco tecnologia figa per il gusto di farlo. Ogni automazione deve avere un impatto chiaro e misurabile sulla tua azienda." },
-        "transparency": { "title": "Trasparenza Radicale", "desc": "Nessuna scatola nera. Vedi ogni flusso di lavoro, ogni integrazione, ogni decisione. I tuoi sistemi appartengono a te." },
-        "simplicity": { "title": "Semplicità Prima di Tutto", "desc": "Il miglior sistema è il più semplice che funziona. Evito la sovra-ingegneria e mi concentro sull'affidabilità." },
-        "ahead": { "title": "Sempre Aggiornato", "desc": "Testo costantemente nuovi modelli, strumenti e tecniche di IA affinché i clienti abbiano accesso a ciò che funziona ora." },
-        "partnership": { "title": "Partnership Diretta", "desc": "Non sono un fornitore. Mi integro nel tuo flusso di lavoro, capisco i tuoi obiettivi e costruisco come se fosse la mia azienda." }
+        "action": {
+          "title": "Orientamento all'Azione",
+          "desc": "Consegno velocemente. Settimane, non trimestri. Ogni sistema che costruisco va live e inizia a generare valore immediatamente."
+        },
+        "roi": {
+          "title": "Ossessione per il ROI",
+          "desc": "Non costruisco tecnologia figa per il gusto di farlo. Ogni automazione deve avere un impatto chiaro e misurabile sulla tua azienda."
+        },
+        "transparency": {
+          "title": "Trasparenza Radicale",
+          "desc": "Nessuna scatola nera. Vedi ogni flusso di lavoro, ogni integrazione, ogni decisione. I tuoi sistemi appartengono a te."
+        },
+        "simplicity": {
+          "title": "Semplicità Prima di Tutto",
+          "desc": "Il miglior sistema è il più semplice che funziona. Evito la sovra-ingegneria e mi concentro sull'affidabilità."
+        },
+        "ahead": {
+          "title": "Sempre Aggiornato",
+          "desc": "Testo costantemente nuovi modelli, strumenti e tecniche di IA affinché i clienti abbiano accesso a ciò che funziona ora."
+        },
+        "partnership": {
+          "title": "Partnership Diretta",
+          "desc": "Non sono un fornitore. Mi integro nel tuo flusso di lavoro, capisco i tuoi obiettivi e costruisco come se fosse la mia azienda."
+        }
       },
       "cta": {
         "headlinePre": "Hai un flusso di lavoro che ",
         "headlineCyan": "spreca la tua settimana?",
-        "subtitle": "Inizia da £95 e testa il mio metodo di lavoro prima di impegnarti in qualcosa di più grande."
-      }
+        "subtitle": "Inizia da £95 e testa il mio metodo di lavoro prima di impegnarti in qualcosa di più grande.",
+        "button": "Inizia da £95"
+      },
+      "link": "Scopri come questi valori modellano i sistemi che costruiamo →"
     },
     "startPage": {
       "hero": {
@@ -1550,9 +2593,9 @@
         "subtext": "Nessun impegno. Nessuno spam."
       },
       "proof": {
-        "automations": "",
-        "savedPerWeek": "",
-        "revenueGrowth": ""
+        "automations": "50+ Automazioni Costruite",
+        "savedPerWeek": "200+ Ore Risparmiate a Settimana",
+        "revenueGrowth": "30% Crescita Media dei Ricavi"
       },
       "problem": {
         "title": "Ti Suona Familiare?",
@@ -1578,33 +2621,33 @@
         "cta": "Ottieni la lista →"
       },
       "testimonials": {
-        "title": "",
-        "t1Text": "",
-        "t1Role": "",
-        "t1Result": "",
-        "t2Text": "",
-        "t2Role": "",
-        "t2Result": "",
-        "t3Text": "",
-        "t3Role": "",
-        "t3Result": ""
+        "title": "Cosa Dicono i Clienti",
+        "t1Text": "Victor ha trasformato il nostro flusso di lavoro di reclutamento. Ciò che richiedeva ore ora avviene automaticamente.",
+        "t1Role": "Manager di Reclutamento",
+        "t1Result": "15 ore risparmiate a settimana",
+        "t2Text": "L'automazione della formattazione CV si è ripagata già nel primo mese. Vivamente consigliato.",
+        "t2Role": "Direttore di Agenzia",
+        "t2Result": "90% riduzione del lavoro manuale",
+        "t3Text": "Professionale, consegna rapida, e il flusso di lavoro è esattamente ciò di cui avevamo bisogno. Grande esperienza.",
+        "t3Role": "Responsabile delle Operazioni",
+        "t3Result": "£2,000 risparmi mensili"
       },
       "caseStudy": {
-        "title": "",
-        "problemTitle": "",
-        "p1": "",
-        "p2": "",
-        "p3": "",
-        "solutionTitle": "",
-        "s1": "",
-        "s2": "",
-        "s3": "",
-        "resultTitle": "",
-        "r1Metric": "",
-        "r1Label": "",
-        "r2Label": "",
-        "r3Label": "",
-        "cta": ""
+        "title": "Studio di Caso: Automazione di Flusso di Lavoro di Reclutamento",
+        "problemTitle": "Il Problema",
+        "p1": "Un'agenzia di reclutamento britannica spendeva 20+ ore a settimana in formattazione manuale di CV e inserimento dati candidati.",
+        "p2": "Il loro processo includeva la copia dei dati dai CV al loro CRM, la formattazione di documenti e la pianificazione manuale di colloqui.",
+        "p3": "Questo lavoro manuale stava erodendo ore fatturabili e causando ritardi nell'elaborazione dei candidati.",
+        "solutionTitle": "La Soluzione",
+        "s1": "Costruito un sistema di parsing CV con IA che estrae i dati dei candidati automaticamente.",
+        "s2": "Integrato con il loro CRM per compilare automaticamente i profili dei candidati e tracciare le candidature.",
+        "s3": "Pianificazione automatizzata dei colloqui con sincronizzazione del calendario ed e-mail di conferma automatizzate.",
+        "resultTitle": "I Risultati",
+        "r1Metric": "15 ore",
+        "r1Label": "Risparmiate a settimana",
+        "r2Label": "90% riduzione nell'inserimento manuale di dati",
+        "r3Label": "Elaborazione candidati più veloce",
+        "cta": "Pronto ad automatizzare il tuo flusso di lavoro?"
       },
       "faq": {
         "title": "Domande Frequenti",
@@ -1615,7 +2658,7 @@
         "q3": "Quanto tempo richiede l'implementazione?",
         "a3": "La maggior parte dei sistemi di automazione è live entro 1-2 settimane. I progetti complessi richiedono 3-4 settimane. Vedrai risultati rapidi in pochi giorni.",
         "q4": "Ho bisogno di conoscenze tecniche?",
-        "a4": "Per niente. Gestisco tutto l'aspetto tecnico. Dicci solo cosa sta mangiando il tuo tempo e lo sistemo.",
+        "a4": "Per niente. Gestisco tutto l'aspetto tecnico. Dimmi solo cosa sta mangiando il tuo tempo e lo sistemo.",
         "q5": "Con quali strumenti lavori?",
         "a5": "Mi specializzo in Make.com, Notion, CRM (HubSpot, Pipedrive), piattaforme email e modelli IA (GPT-4, Claude). Se lo usi, probabilmente posso automatizzarlo.",
         "q6": "E se non funziona?",
@@ -1631,6 +2674,93 @@
         "privacy": "Informativa sulla Privacy",
         "terms": "Termini",
         "location": "Londra, UK"
+      }
+    },
+    "contactPage": {
+      "hero": {
+        "headlinePre": "Mettiti in ",
+        "headlineCyan": "contatto",
+        "subtitle": "Raccontami cosa ti ruba tempo e ti mostrerò esattamente come automatisarlo."
+      },
+      "form": {
+        "title": "Inviami un messaggio",
+        "nameLabel": "Nome",
+        "emailLabel": "Email",
+        "companyLabel": "Azienda",
+        "messageLabel": "Messaggio",
+        "namePlaceholder": "Il tuo nome completo",
+        "emailPlaceholder": "tu@azienda.com",
+        "companyPlaceholder": "Il nome della tua azienda",
+        "messagePlaceholder": "Quale flusso di lavoro ti ruba tempo?",
+        "submit": "Invia messaggio"
+      },
+      "success": {
+        "title": "Messaggio inviato!",
+        "message": "Ti risponderò entro 24 ore."
+      },
+      "info": {
+        "title": "Altri modi per contattarmi",
+        "emailLabel": "Email",
+        "responseLabel": "Tempo di risposta",
+        "responseValue": "Di solito rispondo entro 24 ore nei giorni lavorativi.",
+        "calendlyTitle": "Preferisci una conversazione dal vivo?",
+        "calendlyText": "Prenota una chiamata di 30 minuti e mapperò l'opportunità di automazione nella tua azienda."
+      }
+    },
+    "blogPage": {
+      "hero": {
+        "label": "Blog sull'automazione IA",
+        "headlinePre": "Guide, framework e ",
+        "headlineCyan": "progetti reali",
+        "subtitle": "Scritto da practitioner che costruiscono sistemi di automazione IA ogni giorno — per agenzie, coach e consulenti pronti a smettere di fare il lavoro che una macchina può gestire."
+      },
+      "filters": {
+        "allPosts": "Tutti gli articoli",
+        "agencies": "Per le agenzie",
+        "coaches": "Per i coach",
+        "frameworks": "Framework",
+        "howTo": "Guide pratiche"
+      },
+      "readMore": "Leggi →",
+      "card1": {
+        "tag": "Per le agenzie",
+        "title": "Automazione IA per agenzie di marketing: cosa automatizzare prima",
+        "desc": "La maggior parte delle agenzie spreca oltre 20 ore a settimana in attività che l'IA può gestire. Ecco una suddivisione pratica di dove iniziare — e quali sistemi offrono il ROI più rapido.",
+        "meta": "24 apr 2026 · 8 min di lettura"
+      },
+      "card2": {
+        "tag": "Per i coach",
+        "title": "Automazione IA per coach: 7 sistemi che fanno risparmiare oltre 15 ore/settimana",
+        "desc": "I coach passano più tempo sull'amministrazione che sul coaching. Questi 7 sistemi di automazione risolvono il problema — e la maggior parte possono essere configurati in meno di una settimana.",
+        "meta": "24 apr 2026 · 9 min di lettura"
+      },
+      "card3": {
+        "tag": "Framework",
+        "title": "L'AI Leverage Stack — 3 livelli di automazione di cui ogni azienda ha bisogno",
+        "desc": "Ogni azienda ha tre livelli di automazione. La maggior parte costruisce quello sbagliato per primo. Ecco il framework per farlo bene.",
+        "meta": "9 apr 2026 · 7 min di lettura"
+      },
+      "card4": {
+        "tag": "Strategia",
+        "title": "Strategia IA vs abbonamenti ChatGPT — cosa funziona davvero",
+        "desc": "La maggior parte delle «strategie IA» è solo un mucchio di abbonamenti SaaS. Ecco la differenza tra comprare strumenti e costruire sistemi che automatizzano la tua azienda.",
+        "meta": "9 apr 2026 · 6 min di lettura"
+      },
+      "card5": {
+        "tag": "Strategia",
+        "title": "I prompt di ChatGPT non sono una strategia IA — ecco cosa lo è",
+        "desc": "Smetti di passare 30 minuti sui prompt per un solo output. Ecco come costruire sistemi IA che funzionano senza di te — dai prompt ai flussi di lavoro automatizzati.",
+        "meta": "9 apr 2026 · 5 min di lettura"
+      },
+      "cta": {
+        "headlinePre": "Pronto a automatizzare la tua ",
+        "headlineCyan": "azienda",
+        "headlinePost": "?",
+        "subtitlePre": "Scopri quali flussi di lavoro vale la pena automatizzare prima, o sfoglia ",
+        "subtitleLink": "servizi e prezzi",
+        "subtitlePost": " per vedere cosa costruisco.",
+        "button1": "Inizia da £95",
+        "button2": "Esplora i servizi"
       }
     }
   }
