@@ -5,40 +5,31 @@ document.addEventListener('DOMContentLoaded', function() {
     var auditForm = document.getElementById('auditForm');
         var formSuccess = document.getElementById('formSuccess');
 
-            if (auditForm) {
-                    auditForm.addEventListener('submit', function(e) {
-                                e.preventDefault();
-                                            var formData = new FormData(this);
-                                                        var data = {
-                                                                        firstName: formData.get('firstName'),
-                                                                                        email: formData.get('email'),
-                                                                                                        company: formData.get('company')
-                                                                                                                    };
-                                                                                                                    
-                                                                                                                                // Send to Make webhook
-                                                                                                                                            fetch('https://hook.eu2.make.com/239twv22apw49upad8s150xjyaqumbr7', {
-                                                                                                                                                            method: 'POST',
-                                                                                                                                                                            headers: { 'Content-Type': 'application/json' },
-                                                                                                                                                                                            body: JSON.stringify(data)
-                                                                                                                                                                                                        }).then(function(response) {
-                                                                                                                                                                                                                        console.log('Lead captured successfully:', response.status);
-                                                                                                                                                                                                                                    }).catch(function(err) {
-                                                                                                                                                                                                                                                    console.log('Form submitted (webhook may be inactive):', err.message);
-                                                                                                                                                                                                                                                                });
-                                                                                                                                                                                                                                                                
-                                                                                                                                                                                                                                                                            // Show success message
-                                                                                                                                                                                                                                                                                        auditForm.style.display = 'none';
-                                                                                                                                                                                                                                                                                                    formSuccess.style.display = 'block';
-                                                                                                                                                                                                                                                                                                    
-                                                                                                                                                                                                                                                                                                                // Reset form after 5 seconds
-                                                                                                                                                                                                                                                                                                                            setTimeout(function() {
-                                                                                                                                                                                                                                                                                                                                            auditForm.reset();
-                                                                                                                                                                                                                                                                                                                                                            auditForm.style.display = 'flex';
-                                                                                                                                                                                                                                                                                                                                                                            formSuccess.style.display = 'none';
-                                                                                                                                                                                                                                                                                                                                                                                        }, 5000);
-                                                                                                                                                                                                                                                                                                                                                                                                });
-                                                                                                                                                                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                                                                                                                                                                    
+    if (auditForm) {
+        auditForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            var submitBtn = auditForm.querySelector('[type="submit"]');
+            var formError = document.getElementById('auditFormError');
+            if (formError) formError.style.display = 'none';
+            if (submitBtn) submitBtn.disabled = true;
+
+            fetch('/', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: new URLSearchParams(new FormData(auditForm)).toString()
+            }).then(function(res) {
+                // fetch() resolves on 404/500 too, so check before saying thank you
+                if (!res.ok) throw new Error('Form not accepted: ' + res.status);
+                auditForm.reset();
+                auditForm.style.display = 'none';
+                formSuccess.style.display = 'block';
+            }).catch(function() {
+                if (formError) formError.style.display = 'block';
+                if (submitBtn) submitBtn.disabled = false;
+            });
+        });
+    }
+
                                                                                                                                                                                                                                                                                                                                                                                                         // FAQ accordion
                                                                                                                                                                                                                                                                                                                                                                                                             document.querySelectorAll('.faq-question').forEach(function(question) {
                                                                                                                                                                                                                                                                                                                                                                                                                     question.addEventListener('click', function() {

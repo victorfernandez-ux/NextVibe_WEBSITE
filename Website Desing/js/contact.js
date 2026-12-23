@@ -42,7 +42,9 @@
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
             body: new URLSearchParams(new FormData(form)).toString()
         })
-        .then(function() {
+        .then(function(res) {
+            // fetch() resolves on 404/500 too, so check before saying thank you
+            if (!res.ok) throw new Error('Form not accepted: ' + res.status);
             form.style.display = 'none';
             var success = document.getElementById('formSuccess');
             if (success) success.classList.add('show');
